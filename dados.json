@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-11-30T09:40:00-03:00",
+ "updatedAt": "2026-11-30T09:45:00-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -7691,11 +7691,460 @@
   "q1-18": {
    "h": 4,
    "a": 1,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#14 Claudemi Felix da Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#11 Diego Alves de Lima",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#21 Antônio Henrique Santos Souza",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#09 Guilherme dos Santos Santana",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#10 Ryan Santos Inocêncio",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#10 Ryan Santos Inocêncio",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#21 Antônio Henrique Santos Souza",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#06 Jefersson Rodrigues de Almeida",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#02 Valdomiro da Silva Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#08 José Weslley Kássio R. de Carvalho",
+     "c": "r",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q1-18-1.jpg"
+   ],
+   "obs": "Claudemi e Diego Alves marcaram no 1º tempo, e Guilherme e Ryan, no 2º; Antônio Henrique descontou para o Canadá. José Weslley Kássio (#08, Canadá) foi expulso no 2º tempo. Árbitro: Vinícius. Capitães: Joeverton (Futfisio) e Henrique (Canadá). Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:45:00-03:00",
+   "info": {
+    "inicio": "19h16"
+   },
+   "atletas": {
+    "h": [
+     [
+      "03",
+      "Saulo Araújo Fontes"
+     ],
+     [
+      "04/18",
+      "Rodrigo Barreto Góis de Souza"
+     ],
+     [
+      "02",
+      "Edson Dhyego Mariano Silva"
+     ],
+     [
+      "13/15",
+      "Bruno Lima da Silva"
+     ],
+     [
+      "–",
+      "Carlos Daniel Santana Santos"
+     ],
+     [
+      "11",
+      "Diego Alves de Lima"
+     ],
+     [
+      "06",
+      "Jefersson Rodrigues de Almeida"
+     ],
+     [
+      "21",
+      "Marcelo Bento de Andrade"
+     ],
+     [
+      "–",
+      "Rafael Alves da Silva"
+     ],
+     [
+      "05",
+      "Joeverton Silva dos Santos"
+     ],
+     [
+      "10",
+      "Ryan Santos Inocêncio"
+     ],
+     [
+      "14/09",
+      "Claudemi Felix da Silva"
+     ],
+     [
+      "08",
+      "Matheus dos Anjos Silva"
+     ],
+     [
+      "09",
+      "Guilherme dos Santos Santana"
+     ],
+     [
+      "–",
+      "James Lisboa de Farias"
+     ],
+     [
+      "17",
+      "Jardson Evangelista"
+     ],
+     [
+      "18",
+      "Wesley Henrique"
+     ],
+     [
+      "15",
+      "Igor de Jesus"
+     ]
+    ],
+    "a": [
+     [
+      "21",
+      "Antônio Henrique Santos Souza"
+     ],
+     [
+      "05/11",
+      "Luiz Fagno de Jesus Santos"
+     ],
+     [
+      "07",
+      "José Edinaldo Firmino"
+     ],
+     [
+      "15/17",
+      "Everton Rocha Santos"
+     ],
+     [
+      "04",
+      "João Paulo Almeida Gomes"
+     ],
+     [
+      "17",
+      "Thallys Davi Viana Goios"
+     ],
+     [
+      "–",
+      "Paulo César Teixeira Alves"
+     ],
+     [
+      "10/03",
+      "Alex Júnior de Lima Silva"
+     ],
+     [
+      "–",
+      "Elison Salustiano da Silva"
+     ],
+     [
+      "06",
+      "Camargo Pereira Lourenço"
+     ],
+     [
+      "–",
+      "Rikelme Cirino dos Santos"
+     ],
+     [
+      "01",
+      "Fábio Henrique Oliveira Brazil"
+     ],
+     [
+      "08",
+      "José Weslley Kássio R. de Carvalho"
+     ],
+     [
+      "–",
+      "Vitor Júnior Aragão da Penha"
+     ],
+     [
+      "09",
+      "Nadson dos Santos Silva"
+     ],
+     [
+      "14/07",
+      "Henrique da Silva Santos"
+     ],
+     [
+      "02",
+      "Valdomiro da Silva Santos"
+     ],
+     [
+      "–",
+      "Mateus Gomes Neto"
+     ],
+     [
+      "–",
+      "Francielio de Assis Gonçalves"
+     ],
+     [
+      "–",
+      "José Talmir Cavalcante dos Santos"
+     ],
+     [
+      "03",
+      "Cristiano Silva do Carmo"
+     ],
+     [
+      "11",
+      "Jaelson dos S. Torres"
+     ]
+    ]
+   }
+  },
+  "q2-18": {
+   "h": 0,
+   "a": 0,
    "goals": [],
-   "cards": [],
-   "sumula": [],
-   "obs": "Resultado informado pela organização. Autores dos gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-11-29T22:10:00-03:00"
+   "cards": [
+    {
+     "t": "a",
+     "p": "#06 Rangel Silva Santos",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#80 Luozimário Gomes da Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#07 Samuel Nazaré dos Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#14 Izaelson Nunes",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q2-18-1.jpg"
+   ],
+   "info": {
+    "inicio": "15h41"
+   },
+   "atletas": {
+    "h": [
+     [
+      "01",
+      "Geovanne Barbosa Carvalho"
+     ],
+     [
+      "–",
+      "Paulo Vinícius Santos Pereira"
+     ],
+     [
+      "–",
+      "Vitor Hugo Lisboa da Silva"
+     ],
+     [
+      "–",
+      "John Ygo Costa Souza"
+     ],
+     [
+      "80",
+      "Luozimário Gomes da Silva"
+     ],
+     [
+      "–",
+      "Mardoqueu Siva Feitosa"
+     ],
+     [
+      "–",
+      "Luiz Henrique dos Santos Teixeira"
+     ],
+     [
+      "14",
+      "Júlio César Santos Bonfim"
+     ],
+     [
+      "17/20",
+      "Leandro dos Santos Conceição"
+     ],
+     [
+      "08",
+      "Wesley Henrique dos Santos"
+     ],
+     [
+      "10",
+      "Igor de Jesus Leandro"
+     ],
+     [
+      "–",
+      "Marcos Souza dos Santos"
+     ],
+     [
+      "21",
+      "Manoel Diego dos Santos Silva"
+     ],
+     [
+      "06/15",
+      "Uilton Santos da Silva"
+     ],
+     [
+      "27",
+      "Miguel Otávio Cordeiro Mendonça"
+     ],
+     [
+      "–",
+      "Gilderlan Aragão dos Santos"
+     ],
+     [
+      "13",
+      "Rafael Carvalho dos Reis"
+     ],
+     [
+      "15",
+      "Emerson Salustiano da Silva"
+     ],
+     [
+      "–",
+      "Robério Santos Pereira"
+     ],
+     [
+      "33/80",
+      "Leandro Gomes Silva"
+     ],
+     [
+      "11",
+      "José Rael Gomes dos Anjos"
+     ],
+     [
+      "04",
+      "Jardson Evangelista Lima"
+     ],
+     [
+      "12",
+      "Antônio Vilmar Veras Santos Filho"
+     ],
+     [
+      "77/14",
+      "Erivaldo Mendonça Santos"
+     ],
+     [
+      "20",
+      "Edson de Souza Bezerra"
+     ]
+    ],
+    "a": [
+     [
+      "03",
+      "Diego Santos da Conceição"
+     ],
+     [
+      "19",
+      "Marx Alves da Silva"
+     ],
+     [
+      "09",
+      "Wanderson Felix Lima"
+     ],
+     [
+      "06/22",
+      "Rangel Silva Santos"
+     ],
+     [
+      "11",
+      "Jaelson dos Santos Torres"
+     ],
+     [
+      "14",
+      "Izaelson Nunes"
+     ],
+     [
+      "–",
+      "Paulo Henrique Felix dos Santos"
+     ],
+     [
+      "10",
+      "Robson de Lima da Silva"
+     ],
+     [
+      "–",
+      "Allan Silva Santos"
+     ],
+     [
+      "08",
+      "Ronald Santos da Cruz"
+     ],
+     [
+      "22",
+      "Maycon Gomes de Souza"
+     ],
+     [
+      "12",
+      "José Cleildo Vieira de Góis"
+     ],
+     [
+      "17",
+      "Luciano Souza de Oliveira"
+     ],
+     [
+      "04",
+      "Cristiano Silva do Carmo"
+     ],
+     [
+      "–",
+      "Bruno Sousa Andrade"
+     ],
+     [
+      "01",
+      "Eduardo Vieira dos Santos"
+     ],
+     [
+      "20",
+      "Adisson Andrade de Jesus"
+     ],
+     [
+      "07",
+      "Samuel Nazaré dos Santos"
+     ],
+     [
+      "–",
+      "Jaelson Felix da Silva"
+     ]
+    ]
+   },
+   "obs": "Empate sem gols. Capitães: Jardel (Futfisio) e Adisson (Cuiabá). Alguns números da relação estão rasurados na súmula. Cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:45:00-03:00"
   }
  }
 }
