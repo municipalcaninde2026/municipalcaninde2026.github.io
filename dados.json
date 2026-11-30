@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-11-30T09:45:00-03:00",
+ "updatedAt": "2026-11-30T09:50:00-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -4260,12 +4260,12 @@
    "at": "2026-11-16T12:00:00-03:00"
   },
   "vet-9": {
-   "h": 3,
-   "a": 0,
+   "h": 0,
+   "a": 3,
    "goals": [],
    "cards": [],
-   "obs": "Vitória da ADEC por 3 × 0 no jogo de 14/11.",
-   "at": "2026-11-15T11:30:00-03:00"
+   "obs": "Resultado administrativo de 3 × 0 para o Capim Grosso 2, por decisão da Comissão Organizadora e Disciplinar (comunicado oficial de 19/11/2026): a ADEC utilizou atleta em desacordo com os critérios de idade do regulamento e perdeu os 3 pontos. Em campo, a ADEC havia vencido por 3 × 0 em 14/11.",
+   "at": "2026-11-30T09:50:00-03:00"
   },
   "q1-10": {
    "h": 5,
