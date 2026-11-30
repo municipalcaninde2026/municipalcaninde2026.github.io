@@ -506,7 +506,9 @@ const TEAM_INFO = {
  'capim-grosso-1':{full:'Capim Grosso I'},'capim-grosso-2':{full:'Capim Grosso II'},'adec':{full:'ADEC'},'alto-bonito-v':{full:'Alto Bonito'}
 };
 const ADIADO = {'q1-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q2-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q1-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q2-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q1-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q2-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q1-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'},'q2-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'},'q1-qf1':{de:'01/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q2-qf1':{de:'01/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q1-qf2':{de:'03/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q2-qf2':{de:'03/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'}};
-const AVISO_QF='<p class="warn"><b>Comunicado da Comissão Organizadora (29/11):</b> a 1ª fase terminou em 29/11. As situações de duas partidas do Grupo B do 1º Quadro foram enviadas ao Departamento Jurídico do Município, com parecer previsto até 02/12. As datas antigas das quartas foram canceladas; as novas datas previstas são 03, 04, 05 e 06/12. Confrontos e horários oficiais serão confirmados pela Comissão após o parecer. Os confrontos abaixo seguem a classificação pelos placares de campo.</p>';
+const KO_LOCK={q1:true}; // confrontos das quartas do 1º Quadro aguardam o parecer jurídico (comunicado de 29/11)
+const hrOf=m=>m&&m.ko&&/^qf/.test(m.kid||'')?'a confirmar':fmtHr(m.h);
+const AVISO_QF='<p class="warn"><b>Comunicado da Comissão Organizadora (29/11):</b> a 1ª fase terminou em 29/11. As situações de duas partidas do Grupo B do 1º Quadro foram enviadas ao Departamento Jurídico do Município, com parecer previsto até 02/12. As datas antigas das quartas foram canceladas; as novas datas previstas são 03, 04, 05 e 06/12. Confrontos e horários oficiais serão confirmados pela Comissão após o parecer. Os confrontos das quartas do 1º Quadro aparecem como “a definir” até a divulgação oficial.</p>';
 const AVISO_B='<p class="warn"><b>Classificação provisória:</b> duas partidas do Grupo B (Capim Grosso × América e Alto Bonito × União Canindé) estão em análise no Departamento Jurídico do Município, com parecer previsto até 02/12. Até a decisão da Comissão, a tabela mostra os placares de campo.</p>';
 const APOIO_WHATS='5579999111241', APOIO_FONE='(79) 99911-1241';
 const SPONSORS=[{k:'77-promocoes',n:'77 Promoções'},{k:'adriano-farma',n:'Adriano Farma'},{k:'amigos-da-refrigeracao',n:'Amigos da Refrigeração'},{k:'betogas',n:'BetoGás'},{k:'branco-de-artur',n:'Branco de Artur'},{k:'rildo-joaquim',n:'Vereador Rildo Joaquim'},{k:'dt-estetica',n:'DT Estética Automotiva'},{k:'g9-fitness',n:'G9 Fitness'},{k:'isaias-multimarcas',n:'Isaías Multimarcas'},{k:'jucimar',n:'Jucimar Mototáxi'},{k:'kiss-modas',n:'Kiss Modas'},{k:'clenia-ventura',n:'Clênia Ventura Estética'},{k:'copa-de-vaquejada',n:'Copa de Vaquejada'},{k:'mercadinho-lisboa',n:'Mercadinho Lisboa'},{k:'rancho-novo-horizonte',n:'Rancho Novo Horizonte'},{k:'tavares-oliveira',n:'Tavares & Oliveira'},{k:'vavazinho',n:'Vereador Vavazinho da Ambulância'},{k:'emanoel-aleixo',n:'Emanoel Aleixo'},{k:'wilton-da-nova-vida',n:'Wilton da Nova Vida'},{k:'renato-rodrigues',n:'Renato Rodrigues'},{k:'hub-sertao-conecta',n:'HUB Sertão Conecta'}];
@@ -592,7 +594,8 @@ function compute(ck,R){
       if(qw.length===4){qw.sort((a,b)=>rankOf[a]-rankOf[b]);qw.forEach((k,i)=>slots['S'+(i+1)]=k)}
     }
     if(m.kid==='f'){['sf1','sf2'].forEach(s=>{if(ko[s]&&ko[s].win)slots['W'+s]=ko[s].win})}
-    const a=team(m,m.sa),b=team(m,m.sb);
+    const LK=KO_LOCK[ck]&&/^qf/.test(m.kid);
+    const a=LK?null:team(m,m.sa),b=LK?null:team(m,m.sb);
     const r=R[m.id]; const ws=(a&&b)?winnerSide(m,r):null;
     const proj = !done && /^[GTAB]/.test(m.sa);
     ko[m.kid]={a,b,r,win:ws?(ws==='h'?a:b):null,proj};
@@ -711,10 +714,10 @@ function matchCard(m,comp){
   const ya=(r&&r.cards||[]).filter(c=>c.c==='y').length,rd=(r&&r.cards||[]).filter(c=>c.c==='r').length;
   const label = m.ko?m.fase:`${m.rod}ª rodada · Grupo ${m.grupo}`;
   return `<button class="mt" data-act="match" data-id="${m.id}">
-   <div class="mh"><span class="rd">${esc(label)}</span><span>${fmtDay(m)} · ${fmtHr(m.h)}</span></div>
+   <div class="mh"><span class="rd">${esc(label)}</span><span>${fmtDay(m)} · ${hrOf(m)}</span></div>
    <div class="mb">
     <div class="side ${ws?ws==='h'?'win':'lose':''}">${crest(A.k)}<b>${esc(A.n)}</b></div>
-    <div class="sc">${o?`<span>${o.h}</span><i>×</i><span>${o.a}</span>`:`<span class="tm">${fmtHr(m.h)}</span>`}</div>
+    <div class="sc">${o?`<span>${o.h}</span><i>×</i><span>${o.a}</span>`:`<span class="tm">${hrOf(m)}</span>`}</div>
     <div class="side r ${ws?ws==='a'?'win':'lose':''}">${crest(B.k)}<b>${esc(B.n)}</b></div>
    </div>
    <div class="mf"><span class="row" style="gap:6px"><span class="chip ${st.k}">${esc(st.t)}</span>${ADIADO[m.id]?`<span class="chip wait">Adiado de ${ADIADO[m.id].de}</span>`:''}</span>
@@ -734,9 +737,9 @@ function vInicio(comp){
     hero=`<section class="next" aria-label="Próximo jogo"><div class="in">
       <div class="hd"><span class="eyebrow">Próximo jogo · ${esc(C.nome)}</span><span class="chip ${st.k}">${esc(nx.ko?nx.fase:nx.rod+'ª rodada')}</span></div>
       <div class="vs"><div class="t l">${crest(A.k,'cr lg')}<b>${esc(A.n)}</b></div>
-       <div class="mid"><span class="hr">${fmtHr(nx.h)}</span><small>${WDL[nx.dt.getDay()]}, ${nx.dt.getDate()} ${MES[nx.dt.getMonth()]}</small></div>
+       <div class="mid"><span class="hr">${hrOf(nx)}</span><small>${WDL[nx.dt.getDay()]}, ${nx.dt.getDate()} ${MES[nx.dt.getMonth()]}</small></div>
        <div class="t r">${crest(B.k,'cr lg')}<b>${esc(B.n)}</b></div></div>
-      <div class="cd" id="cd" data-t="${nx.dt.getTime()}"><div><b data-u="d">0</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>
+      ${nx.ko&&/^qf/.test(nx.kid||'')?'<p class="note">Data prevista pela Comissão Organizadora. Confronto e horário serão confirmados após o parecer jurídico.</p>':`<div class="cd" id="cd" data-t="${nx.dt.getTime()}"><div><b data-u="d">0</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>`}
       <div class="meta"><span>${ICON.pin}Estádio André Avelino “Andrezão”</span><span>${ICON.clock}${esc(C.dur)}</span></div>
       <div class="row"><button class="btn sm ghost" data-act="match" data-id="${nx.id}">Detalhes do jogo</button><button class="btn sm ghost" data-act="tab" data-tab="jogos">Ver tabela completa</button></div>
     </div></section>`;
@@ -786,7 +789,7 @@ function teamSheet(k,ckIn){
   if(I.mascote)facts.push(`<span class="chip">Mascote: ${esc(I.mascote)}</span>`);
   facts.push(`<span class="chip">Grupo ${g} · ${pos}º lugar</span>`);
   const line=m=>{const r=R[m.id];const o=outcome(m,r);const s=sides(m,comp);const home=s.a===k;const opp=home?s.b:s.a;
-    let res='P',sc2=fmtHr(m.h);if(o){const gf=home?o.h:o.a,ga=home?o.a:o.h;res=gf>ga?'V':gf<ga?'D':'E';sc2=`${gf}×${ga}`}
+    let res='P',sc2=hrOf(m);if(o){const gf=home?o.h:o.a,ga=home?o.a:o.h;res=gf>ga?'V':gf<ga?'D':'E';sc2=`${gf}×${ga}`}
     return `<button class="ml" data-act="match" data-id="${m.id}"><span class="res ${res}">${res==='P'?'·':res}</span><span>${home?'':'@ '}${esc(clubName(opp))}<small>${fmtDay(m)} · ${m.ko?m.fase:m.rod+'ª rodada'}</small></span><b>${sc2}</b></button>`};
   const tabs=cats.length>1?`<div class="cattabs">${cats.map(c=>`<button class="fbtn only" data-act="team-cat" data-k="${k}" data-c="${c.key}" aria-pressed="${c.key===C.key}">${esc(c.nome)}</button>`).join('')}</div>`:'';
   const body=`<div class="th" style="--tc:${club.c||'#555'}">${crest(k)}<div style="min-width:0"><h3>${esc(clubName(k))}</h3><div class="fn">${esc(I.full||clubName(k))}${I.cidade?' · '+esc(I.cidade):''}</div><div class="row">${facts.join('')}</div></div></div>
@@ -990,15 +993,15 @@ function matchSheet(id){
   const ev=[];if(r){(r.goals||[]).forEach(g=>ev.push({...g,k:'g'}));(r.cards||[]).forEach(c=>ev.push({...c,k:c.c}))}
   ev.sort((x,y)=>(x.tp||1)-(y.tp||1));
   const tl=ev.length?`<div class="tl"><div class="tlh"><div>${esc(A.n)}</div><div>${esc(B.n)}</div></div>${ev.map(e=>{const ic=e.k==='g'?BALL:`<i class="${e.k==='y'?'ca':'cv'}"></i>`;const cell=`${e.t==='h'?ic:''}<span>${esc(e.p||'Não identificado')}${e.og&&!/contra/i.test(e.p||'')?' (contra)':''}</span><small>${e.tp?e.tp+'º T':''}</small>${e.t==='a'?ic:''}`;return `<div class="tlr"><div>${e.t==='h'?cell:''}</div><div>${e.t==='a'?cell:''}</div></div>`}).join('')}</div>`:(r?'<p class="note">Sem gols ou cartões lançados.</p>':'');
-  const shareTxt=`Municipal 2026 · ${C.nome} · ${m.ko?m.fase:m.rod+'ª rodada'}\n${A.n} ${o?o.h+' x '+o.a:'x'} ${B.n}${o&&o.pen&&o.h===o.a&&o.pen.h!=null?` (pênaltis ${o.pen.h}–${o.pen.a})`:''}\n${o?'':`${WDL[m.dt.getDay()]} ${m.d} às ${fmtHr(m.h)} · `}Andrezão\n${location.origin+location.pathname}`;
+  const shareTxt=`Municipal 2026 · ${C.nome} · ${m.ko?m.fase:m.rod+'ª rodada'}\n${A.n} ${o?o.h+' x '+o.a:'x'} ${B.n}${o&&o.pen&&o.h===o.a&&o.pen.h!=null?` (pênaltis ${o.pen.h}–${o.pen.a})`:''}\n${o?'':`${WDL[m.dt.getDay()]} ${m.d} às ${hrOf(m)} · `}Andrezão\n${location.origin+location.pathname}`;
   const sum=r&&r.sumula||[];
-  const body=`<div class="board"><div class="t">${crest(A.k,'cr lg')}<b>${esc(A.n)}</b></div><div class="big">${o?`<span class="pop">${o.h}</span><i>×</i><span class="pop" style="animation-delay:.08s">${o.a}</span>`:`<span style="font-size:30px">${fmtHr(m.h)}</span>`}</div><div class="t">${crest(B.k,'cr lg')}<b>${esc(B.n)}</b></div></div>
+  const body=`<div class="board"><div class="t">${crest(A.k,'cr lg')}<b>${esc(A.n)}</b></div><div class="big">${o?`<span class="pop">${o.h}</span><i>×</i><span class="pop" style="animation-delay:.08s">${o.a}</span>`:`<span style="font-size:30px">${hrOf(m)}</span>`}</div><div class="t">${crest(B.k,'cr lg')}<b>${esc(B.n)}</b></div></div>
    <div class="row" style="justify-content:center"><span class="chip ${st.k}">${esc(st.t)}</span>${o&&o.pen&&o.h===o.a&&o.pen.h!=null?`<span class="chip">Pênaltis ${o.pen.h}–${o.pen.a}</span>`:''}${r&&r.wo?`<span class="chip wait">${esc(r.wo==='h'?A.n:B.n)} não compareceu</span>`:''}${A.proj||B.proj?'<span class="chip">confronto projetado</span>':''}${r&&r.sim?'<span class="chip sim">placar simulado</span>':''}</div>
    ${tl}
    ${r&&r.obs?`<p class="note">${esc(r.obs)}</p>`:''}
    ${r&&r.atletas?lineup(r,A,B):''}
    <section><div class="sh"><h2 style="font-size:20px">Súmula</h2><span class="r">${sum.length?'toque para ampliar':''}</span></div>${sum.length?`<div class="sumu">${sum.map((u,i)=>`<button data-act="sumula" data-id="${id}" data-i="${i}" aria-label="Abrir página ${i+1} da súmula"><img src="${esc(u)}" alt="" loading="lazy"><span>Pág. ${i+1}</span></button>`).join('')}</div>`:`<p class="note">${r?'A foto da súmula ainda não foi anexada.':'A súmula aparece aqui depois do jogo, junto com o placar oficial.'}</p>`}</section>
-   <dl class="kv"><dt>Categoria</dt><dd>${esc(C.nome)}</dd><dt>Fase</dt><dd>${esc(m.ko?m.fase:`${m.rod}ª rodada · Grupo ${m.grupo}`)}</dd><dt>Data</dt><dd>${WDL[m.dt.getDay()]}, ${m.d}/2026 às ${fmtHr(m.h)}</dd><dt>Local</dt><dd>Estádio André Avelino “Andrezão”</dd>${ADIADO[id]?`<dt>Observação</dt><dd>${esc(ADIADO[id].motivo)}</dd>`:''}<dt>Duração</dt><dd>${esc(C.dur)}</dd><dt>Mando</dt><dd>${esc(A.n)} (lado esquerdo da tabela, Art. 15)</dd>${r&&r.info&&r.info.inicio?`<dt>Início</dt><dd>${esc(r.info.inicio)}</dd>`:''}${r&&r.info&&r.info.mesario?`<dt>Mesário</dt><dd>${esc(r.info.mesario)}</dd>`:''}</dl>
+   <dl class="kv"><dt>Categoria</dt><dd>${esc(C.nome)}</dd><dt>Fase</dt><dd>${esc(m.ko?m.fase:`${m.rod}ª rodada · Grupo ${m.grupo}`)}</dd><dt>Data</dt><dd>${WDL[m.dt.getDay()]}, ${m.d}/2026 às ${hrOf(m)}</dd><dt>Local</dt><dd>Estádio André Avelino “Andrezão”</dd>${ADIADO[id]?`<dt>Observação</dt><dd>${esc(ADIADO[id].motivo)}</dd>`:''}<dt>Duração</dt><dd>${esc(C.dur)}</dd><dt>Mando</dt><dd>${esc(A.n)} (lado esquerdo da tabela, Art. 15)</dd>${r&&r.info&&r.info.inicio?`<dt>Início</dt><dd>${esc(r.info.inicio)}</dd>`:''}${r&&r.info&&r.info.mesario?`<dt>Mesário</dt><dd>${esc(r.info.mesario)}</dd>`:''}</dl>
    <div class="row"><a class="btn green sm" href="https://wa.me/?text=${encodeURIComponent(shareTxt)}" target="_blank" rel="noopener">${ICON.share} Compartilhar no WhatsApp</a><button class="btn sm ghost" data-act="copy" data-text="${esc(shareTxt)}">Copiar texto</button>${UI.canEdit&&!UI.sim&&(!m.ko||(A.k&&B.k))?`<button class="btn sm" data-act="edit" data-id="${id}">${ICON.gear} Lançar resultado</button>`:''}</div>`;
   openSheet(m.ko?`${C.nome} · ${m.fase}`:`${C.nome} · ${m.rod}ª rodada`,body);
 }
