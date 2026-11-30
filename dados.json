@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-11-29T22:10:00-03:00",
+ "updatedAt": "2026-11-30T09:40:00-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -6721,38 +6721,963 @@
   "q1-13": {
    "h": 11,
    "a": 0,
-   "goals": [],
-   "cards": [],
-   "sumula": [],
-   "obs": "Jogo atrasado. Placar lançado; gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-11-27T23:40:00-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#22 Pablo Henrique Rodrigues Nobre",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#20 Gilmar Gomes Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#22 Pablo Henrique Rodrigues Nobre",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#09 Paulo Henrique Cardeal Pereira",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#09 Paulo Henrique Cardeal Pereira",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#18 Robson Assis da Silva",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#10 Wesley Assis da Silva",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#07 Wosley Assis da Silva",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#10 Wesley Assis da Silva",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#02 Francisco Barbosa Rios",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#13 Erik Cauã Martins Santos",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "a",
+     "p": "#11 João Paulo de Jesus Santos",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q1-13-1.jpg"
+   ],
+   "obs": "Goleada do Agrovila: Pablo Henrique e Paulo Henrique Cardeal marcaram duas vezes cada no 1º tempo, e Wesley Assis, duas no 2º. Capitães: Robson (Agrovila) e Anderson (Esporte). Alguns números dos gols estão pouco legíveis na súmula. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:40:00-03:00",
+   "info": {
+    "inicio": "20h58"
+   },
+   "atletas": {
+    "h": [
+     [
+      "18/02",
+      "Robson Assis da Silva"
+     ],
+     [
+      "07/16",
+      "Wosley Assis da Silva"
+     ],
+     [
+      "–",
+      "Francescoli Alves Oliveira da Silva"
+     ],
+     [
+      "–",
+      "Wesley Vinícius Fonseca Pereira"
+     ],
+     [
+      "13",
+      "Erik Cauã Martins Santos"
+     ],
+     [
+      "01/12",
+      "José Rafael Gomes Júnior"
+     ],
+     [
+      "04",
+      "Sidney Pereira Venuto"
+     ],
+     [
+      "22",
+      "Pablo Henrique Rodrigues Nobre"
+     ],
+     [
+      "10/20",
+      "Wesley Assis da Silva"
+     ],
+     [
+      "08/17",
+      "Daniel Santana Oliveira"
+     ],
+     [
+      "11",
+      "Wanderson Assis da Silva"
+     ],
+     [
+      "03",
+      "José Douglas Tavares de Melo"
+     ],
+     [
+      "09/15",
+      "Paulo Henrique Cardeal Pereira"
+     ],
+     [
+      "02",
+      "Francisco Barbosa Rios"
+     ],
+     [
+      "–",
+      "Sérgio Gomes do Nascimento"
+     ],
+     [
+      "14",
+      "Gabriel Henrique Santos Fernandes"
+     ],
+     [
+      "20",
+      "Gilmar Gomes Silva"
+     ],
+     [
+      "16",
+      "Leandro Alexandrino dos Santos"
+     ],
+     [
+      "–",
+      "Elias Gomes Cavalcante"
+     ],
+     [
+      "17",
+      "Maycon Júnior Rodrigues da Silva"
+     ],
+     [
+      "15",
+      "Luiz Marcos Caetano Filho"
+     ],
+     [
+      "12",
+      "Pietro Guilherme de Jesus Santos"
+     ]
+    ],
+    "a": [
+     [
+      "11",
+      "João Paulo de Jesus Santos"
+     ],
+     [
+      "–",
+      "Edvaldo Igino dos Santos"
+     ],
+     [
+      "03",
+      "Filaderlson Santos de Jesus"
+     ],
+     [
+      "–",
+      "Marcley Joaquim da Silva"
+     ],
+     [
+      "06/11",
+      "Israel dos Santos Sousa Júnior"
+     ],
+     [
+      "09",
+      "Anderson Gomes da Silva"
+     ],
+     [
+      "–",
+      "Railho dos Santos"
+     ],
+     [
+      "08",
+      "Claudevan Nascimento dos Santos"
+     ],
+     [
+      "07",
+      "José Allif dos Santos Gomes"
+     ],
+     [
+      "02",
+      "Gabriel Vieira da Conceição"
+     ],
+     [
+      "–",
+      "José Wilton da Silva Santos"
+     ],
+     [
+      "04",
+      "Clebson Aragão Oliveira"
+     ],
+     [
+      "–",
+      "Aldey Torquatro dos Santos"
+     ],
+     [
+      "–",
+      "Geyverson Felix dos Santos"
+     ],
+     [
+      "10",
+      "José Adoelson dos Santos Gomes"
+     ],
+     [
+      "–",
+      "Rafael Souza Cruz"
+     ],
+     [
+      "05",
+      "Weverton Batista"
+     ],
+     [
+      "14",
+      "José Alef Gerônimo"
+     ],
+     [
+      "01",
+      "John Viky"
+     ]
+    ]
+   }
   },
   "q2-13": {
    "h": 2,
    "a": 1,
-   "goals": [],
-   "cards": [],
-   "sumula": [],
-   "obs": "Jogo atrasado. Placar lançado; gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-11-27T23:40:00-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#20 Welgton Rodrigues do Nascimento",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#17 Davi Souza Silva",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Kaio Pietro Silva Moura",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#11",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#05 Rafael da Silva Moura",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#11 Kaio Pietro Silva Moura",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#16 Alef Santos Andrade",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#04 Marco Sérgio dos Santos",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q2-13-1.jpg"
+   ],
+   "obs": "Todos os gols saíram no 2º tempo. Um cartão amarelo do Agrovila no 1º tempo foi anotado para a camisa 11, que não consta na relação do Agrovila; há anotações rasuradas no 2º tempo. Capitães: Rafael (Agrovila) e José Alaf (Esporte). Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:40:00-03:00",
+   "info": {
+    "inicio": "19h20"
+   },
+   "atletas": {
+    "h": [
+     [
+      "–",
+      "Hugo Feitosa Furtado"
+     ],
+     [
+      "06",
+      "Jaildo Gomes de Resende"
+     ],
+     [
+      "–",
+      "Pietro Guilherme de Jesus Santos"
+     ],
+     [
+      "09",
+      "Elvis Américo Jesus dos Santos"
+     ],
+     [
+      "–",
+      "Eliel Mariano de Souza"
+     ],
+     [
+      "18",
+      "Antônio Alessandro Dantas de Melo"
+     ],
+     [
+      "08/10",
+      "Carlos André Ferreira Feitosa"
+     ],
+     [
+      "05",
+      "Rafael da Silva Moura"
+     ],
+     [
+      "20/09",
+      "Welgton Rodrigues do Nascimento"
+     ],
+     [
+      "04",
+      "Alex Sandro dos Santos Bezerra"
+     ],
+     [
+      "02",
+      "Carlos Adriano dos Santos"
+     ],
+     [
+      "17/06",
+      "Davi Souza Silva"
+     ],
+     [
+      "19/15",
+      "Alex Barbosa da Cruz"
+     ],
+     [
+      "07",
+      "João Paulo Leite da Silva"
+     ],
+     [
+      "13/02",
+      "Pedro Igor Leandro dos Santos Avelino"
+     ],
+     [
+      "10",
+      "Geovane da Conceição Morais"
+     ],
+     [
+      "16",
+      "Alef Santos Andrade"
+     ],
+     [
+      "–",
+      "Júlio Ramon Ribeiro Viana"
+     ],
+     [
+      "15",
+      "Fábio Ferreira Feitosa"
+     ],
+     [
+      "23",
+      "Jadilson Martins dos Santos"
+     ],
+     [
+      "12",
+      "Paulo Ricardo Siqueira Sandes"
+     ],
+     [
+      "–",
+      "José Barreto Filho"
+     ]
+    ],
+    "a": [
+     [
+      "02/05",
+      "Ray Douglas Ferreira da Silva"
+     ],
+     [
+      "07",
+      "Marcus Vinícius Nunes Diniz"
+     ],
+     [
+      "11",
+      "Kaio Pietro Silva Moura"
+     ],
+     [
+      "15/04",
+      "Tiago Vieira da Costa"
+     ],
+     [
+      "08/16",
+      "Klebison de Sá Melo"
+     ],
+     [
+      "–",
+      "José Maciel Félix"
+     ],
+     [
+      "05",
+      "José Alaf Gerônimo da Silva"
+     ],
+     [
+      "06",
+      "Herick Rodrigues de Lima Cirqueira"
+     ],
+     [
+      "16",
+      "Lucas Vieira da Conceição"
+     ],
+     [
+      "04",
+      "Marco Sérgio dos Santos"
+     ],
+     [
+      "09",
+      "Francisco José de Jesus Moreira"
+     ],
+     [
+      "13",
+      "José Nilton Alves dos Santos"
+     ],
+     [
+      "03",
+      "José Damião Santana Pereira"
+     ],
+     [
+      "17",
+      "Natalino dos Santos Veríssimo"
+     ],
+     [
+      "–",
+      "Thomaz Aquino Neto"
+     ],
+     [
+      "–",
+      "Antônio Kelwyn Braz Grajeiro"
+     ],
+     [
+      "–",
+      "Weverton Batista da Silva"
+     ],
+     [
+      "–",
+      "Antônio Silva"
+     ],
+     [
+      "–",
+      "Lenaldo Lima dos Santos"
+     ],
+     [
+      "–",
+      "Eduardo Melo da Silva"
+     ],
+     [
+      "–",
+      "Marcondes da Silva"
+     ],
+     [
+      "01",
+      "Jhon Vicky de Sá Santos"
+     ]
+    ]
+   }
   },
   "q1-17": {
    "h": 1,
    "a": 2,
-   "goals": [],
-   "cards": [],
-   "sumula": [],
-   "obs": "Resultado informado pela organização. Autores dos gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-11-28T21:20:00-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#19 Eduardo Soares dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#09 João Mateus Santos de Almeida",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#15 Ednaldo Cardoso dos Santos",
+     "tp": 1
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#10 Ramon Bezerra Gomes",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#02 Wellington Rian dos Santos Lima",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#04 Manoel Messias Leite de Souza",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#22 Eliton Souza Medeiros",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#02 Edson Invenção da Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#15 Ednaldo Cardoso dos Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#01 José Jeferson Lemos da Silva",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q1-17-1.jpg"
+   ],
+   "obs": "Todos os gols saíram no 1º tempo: Eduardo Soares abriu para o Real Torre, e João Mateus e Ednaldo viraram para o Red Bull. Edson Invenção (#02, Red Bull) recebeu o segundo cartão amarelo da 1ª fase (o primeiro foi contra o Grêmio Capim Grosso). Árbitro: Vinícius. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:40:00-03:00",
+   "info": {},
+   "atletas": {
+    "h": [
+     [
+      "08",
+      "Adilson Soares dos Santos"
+     ],
+     [
+      "–",
+      "Álvaro Torres Lima"
+     ],
+     [
+      "–",
+      "Jonas Alves Araújo"
+     ],
+     [
+      "–",
+      "Jorge Eduardo Martins Cardoso"
+     ],
+     [
+      "–",
+      "Luiz Otávio Rodrigues Barreto"
+     ],
+     [
+      "10",
+      "Ramon Bezerra Gomes"
+     ],
+     [
+      "06",
+      "Vagner Soares dos Santos"
+     ],
+     [
+      "–",
+      "Maycon Tavares da Silva"
+     ],
+     [
+      "–",
+      "Jamisson dos Santos Silva"
+     ],
+     [
+      "–",
+      "Givanildo de Jesus Gomes"
+     ],
+     [
+      "18",
+      "Eduardo Cardoso da Silva"
+     ],
+     [
+      "–",
+      "José Adilmo Soares dos Santos"
+     ],
+     [
+      "19",
+      "Eduardo Soares dos Santos"
+     ],
+     [
+      "–",
+      "Luís Fernandes Marques de Andrade"
+     ],
+     [
+      "02",
+      "Wellington Rian dos Santos Lima"
+     ],
+     [
+      "–",
+      "Patrick Eduardo Matias Silva"
+     ],
+     [
+      "22",
+      "Eliton Souza Medeiros"
+     ],
+     [
+      "11",
+      "Edenilson Ramos dos Santos"
+     ],
+     [
+      "71",
+      "Matheus Marques dos Santos"
+     ],
+     [
+      "04",
+      "Pedro Lucas Souza da Silva"
+     ]
+    ],
+    "a": [
+     [
+      "–",
+      "Adenison Costa Santos"
+     ],
+     [
+      "16",
+      "Elivelton Aragão Oliveira"
+     ],
+     [
+      "14",
+      "Mikael da Silva Santos"
+     ],
+     [
+      "04/13",
+      "Manoel Messias Leite de Souza"
+     ],
+     [
+      "15",
+      "Ednaldo Cardoso dos Santos"
+     ],
+     [
+      "09/15",
+      "João Mateus Santos de Almeida"
+     ],
+     [
+      "06",
+      "Salatiel Alexandre de Assis"
+     ],
+     [
+      "–",
+      "Liomar Gouveia da Rocha"
+     ],
+     [
+      "02",
+      "Edson Invenção da Silva"
+     ],
+     [
+      "21",
+      "José Tiago da Silva"
+     ],
+     [
+      "–",
+      "Alisson da Silva Santos"
+     ],
+     [
+      "01",
+      "José Jeferson Lemos da Silva"
+     ],
+     [
+      "08",
+      "Brenno Silva Santos"
+     ],
+     [
+      "05",
+      "Antônio Martins dos Santos Neto"
+     ],
+     [
+      "–",
+      "Manoel Everton de Jesus Santos"
+     ],
+     [
+      "11",
+      "Leandro de Santana Correia"
+     ],
+     [
+      "10/21",
+      "Gilmar da Silva Filho"
+     ],
+     [
+      "13",
+      "Leandro Gomes da Silva"
+     ],
+     [
+      "18",
+      "Roberto Bispo da Silva"
+     ]
+    ]
+   }
   },
   "q2-17": {
    "h": 3,
    "a": 1,
-   "goals": [],
-   "cards": [],
-   "sumula": [],
-   "obs": "Resultado informado pela organização. Autores dos gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-11-28T21:30:00-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#11 Adrieu Evangelista dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#02 Eronias Viana dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#09 Edenilson Ramos dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#30 Gilmar da Silva Filho",
+     "tp": 1
+    }
+   ],
+   "cards": [
+    {
+     "t": "a",
+     "p": "#77 João Gabriel Varjão de Oliveira",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#06 Leandro Gomes da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#20 Rodrigo de Souza Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#06 Lucas Gabryell Araújo dos Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#15 João Pedro Rodrigues da Silva",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "sumula": [
+    "sumulas/q2-17-1.jpg"
+   ],
+   "obs": "Todos os gols saíram no 1º tempo. Capitães: Rodrigo de Souza (Lagoa do Frio) e Roberto (Red Bull). Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-11-30T09:40:00-03:00",
+   "info": {},
+   "atletas": {
+    "h": [
+     [
+      "71",
+      "Mateus Marques dos Santos"
+     ],
+     [
+      "18",
+      "Marcelo Agusto Alves dos Santos"
+     ],
+     [
+      "13",
+      "Douglas Leite dos Santos"
+     ],
+     [
+      "19",
+      "Maciel dos Santos"
+     ],
+     [
+      "08",
+      "Emerson Alves dos Santos"
+     ],
+     [
+      "11/17",
+      "Adrieu Evangelista dos Santos"
+     ],
+     [
+      "20",
+      "Rodrigo de Souza Silva"
+     ],
+     [
+      "05/21",
+      "Lucas Jacinto de Meneses"
+     ],
+     [
+      "02/19",
+      "Eronias Viana dos Santos"
+     ],
+     [
+      "09/15",
+      "Edenilson Ramos dos Santos"
+     ],
+     [
+      "17",
+      "Matheus Ramos dos Santos"
+     ],
+     [
+      "22",
+      "Helbert Cavalcante da Cruz"
+     ],
+     [
+      "21",
+      "Gabriel Miguel da Silva"
+     ],
+     [
+      "04/18",
+      "Pedro Lucas Souza da Silva"
+     ],
+     [
+      "–",
+      "Alex Gomes da Silva"
+     ],
+     [
+      "03",
+      "Lázaro Evangelista dos Santos"
+     ],
+     [
+      "14",
+      "Mardinio Bernardino Gomes"
+     ],
+     [
+      "10",
+      "José Gabriel Bezerra da Silva"
+     ],
+     [
+      "15",
+      "João Pedro Rodrigues da Silva"
+     ],
+     [
+      "06",
+      "Lucas Gabryell Araújo dos Santos"
+     ],
+     [
+      "–",
+      "Luciano Oliveira Santos"
+     ]
+    ],
+    "a": [
+     [
+      "–",
+      "Arthur de Souza Oliveira"
+     ],
+     [
+      "–",
+      "Gabriel Clemente Feitosa"
+     ],
+     [
+      "13/4",
+      "Roberto Bispo da Silva"
+     ],
+     [
+      "19",
+      "João Hitallo da Silva Gomes"
+     ],
+     [
+      "09",
+      "José Aécio Rodrigues da Silva"
+     ],
+     [
+      "16",
+      "Antony Richard Santos Vieira"
+     ],
+     [
+      "05",
+      "Romário Vinícius Santos Silva"
+     ],
+     [
+      "–",
+      "Eliel Fellipe Torres Santos"
+     ],
+     [
+      "30/14",
+      "Gilmar da Silva Filho"
+     ],
+     [
+      "92/11",
+      "Rafael de Jesus Monteiro"
+     ],
+     [
+      "77",
+      "João Gabriel Varjão de Oliveira"
+     ],
+     [
+      "04",
+      "Pedro Henrique Oliveira Duarte"
+     ],
+     [
+      "15",
+      "Lucas dos Santos"
+     ],
+     [
+      "14",
+      "Bruno da Silva Alves"
+     ],
+     [
+      "–",
+      "José Sizo Santos Carvalho"
+     ],
+     [
+      "06",
+      "Leandro Gomes da Silva"
+     ],
+     [
+      "–",
+      "Manoel Messias Matos da Silva"
+     ],
+     [
+      "88/19",
+      "Joedson Gomes da Silva"
+     ],
+     [
+      "–",
+      "Ruan Lima Silveira"
+     ],
+     [
+      "01",
+      "Carlos Eduardo Lopes da Silva"
+     ],
+     [
+      "11",
+      "Eduardo Silva Barros"
+     ]
+    ]
+   }
   },
   "vet-17": {
    "h": 4,
