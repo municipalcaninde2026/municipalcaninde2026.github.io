@@ -468,7 +468,7 @@ const CLUB = {
  'alto-bonito-v':{n:'Alto Bonito',s:'ALT',c:'#1F86E0',crest:'alto-bonito'}
 };
 const KO_Q = (h)=>[
- ['qf1','Quartas','01/12',h[0],'G4','G5'],['qf2','Quartas','03/12',h[0],'G3','G6'],
+ ['qf1','Quartas','03/12',h[0],'G4','G5'],['qf2','Quartas','04/12',h[0],'G3','G6'],
  ['qf3','Quartas','05/12',h[1],'G2','T1'],['qf4','Quartas','06/12',h[1],'G1','T2'],
  ['sf1','Semifinal','12/12',h[2],'S2','S3'],['sf2','Semifinal','13/12',h[2],'S1','S4'],
  ['f','Final','20/12',h[2],'Wsf1','Wsf2']];
@@ -505,7 +505,9 @@ const TEAM_INFO = {
  'palmeiras-1':{full:'Palmeiras I'},'palmeiras-2':{full:'Palmeiras II'},'curitiba':{full:'Curituba Veteranos',sigla:'CV',fundado:'2024',estrelas:2,cores:'Amarelo, preto e branco',sobre:'Time de veteranos fundado em 2024, segundo o escudo. O desenho é redondo, em amarelo e preto, com as letras C e V entrelaçadas no centro e duas estrelas no alto.'},
  'capim-grosso-1':{full:'Capim Grosso I'},'capim-grosso-2':{full:'Capim Grosso II'},'adec':{full:'ADEC'},'alto-bonito-v':{full:'Alto Bonito'}
 };
-const ADIADO = {'q1-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q2-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q1-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q2-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q1-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q2-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q1-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'},'q2-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'}};
+const ADIADO = {'q1-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q2-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q1-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q2-11':{de:'17/11',motivo:'Jogo remarcado de 17/11 para 25/11 (tabela atualizada em 18/11)'},'q1-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q2-12':{de:'19/11',motivo:'Jogo remarcado de 19/11 para 20/11 (tabela atualizada em 18/11)'},'q1-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'},'q2-13':{de:'21/11',motivo:'Jogo remarcado de 21/11 para 27/11 (tabela atualizada em 18/11)'},'q1-qf1':{de:'01/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q2-qf1':{de:'01/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q1-qf2':{de:'03/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'},'q2-qf2':{de:'03/12',motivo:'Quartas remarcadas pela Comissão Organizadora (comunicado de 29/11). Data prevista; horário e confronto a confirmar após o parecer jurídico.'}};
+const AVISO_QF='<p class="warn"><b>Comunicado da Comissão Organizadora (29/11):</b> a 1ª fase terminou em 29/11. As situações de duas partidas do Grupo B do 1º Quadro foram enviadas ao Departamento Jurídico do Município, com parecer previsto até 02/12. As datas antigas das quartas foram canceladas; as novas datas previstas são 03, 04, 05 e 06/12. Confrontos e horários oficiais serão confirmados pela Comissão após o parecer. Os confrontos abaixo seguem a classificação pelos placares de campo.</p>';
+const AVISO_B='<p class="warn"><b>Classificação provisória:</b> duas partidas do Grupo B (Capim Grosso × América e Alto Bonito × União Canindé) estão em análise no Departamento Jurídico do Município, com parecer previsto até 02/12. Até a decisão da Comissão, a tabela mostra os placares de campo.</p>';
 const APOIO_WHATS='5579999111241', APOIO_FONE='(79) 99911-1241';
 const SPONSORS=[{k:'77-promocoes',n:'77 Promoções'},{k:'adriano-farma',n:'Adriano Farma'},{k:'amigos-da-refrigeracao',n:'Amigos da Refrigeração'},{k:'betogas',n:'BetoGás'},{k:'branco-de-artur',n:'Branco de Artur'},{k:'rildo-joaquim',n:'Vereador Rildo Joaquim'},{k:'dt-estetica',n:'DT Estética Automotiva'},{k:'g9-fitness',n:'G9 Fitness'},{k:'isaias-multimarcas',n:'Isaías Multimarcas'},{k:'jucimar',n:'Jucimar Mototáxi'},{k:'kiss-modas',n:'Kiss Modas'},{k:'clenia-ventura',n:'Clênia Ventura Estética'},{k:'copa-de-vaquejada',n:'Copa de Vaquejada'},{k:'mercadinho-lisboa',n:'Mercadinho Lisboa'},{k:'rancho-novo-horizonte',n:'Rancho Novo Horizonte'},{k:'tavares-oliveira',n:'Tavares & Oliveira'},{k:'vavazinho',n:'Vereador Vavazinho da Ambulância'},{k:'emanoel-aleixo',n:'Emanoel Aleixo'},{k:'wilton-da-nova-vida',n:'Wilton da Nova Vida'},{k:'renato-rodrigues',n:'Renato Rodrigues'},{k:'hub-sertao-conecta',n:'HUB Sertão Conecta'}];
 const SLOT_LBL = {G1:'1º geral',G2:'2º geral',G3:'3º geral',G4:'4º geral',G5:'5º geral',G6:'6º geral',T1:'1º melhor 3º',T2:'2º melhor 3º',S1:'1º das quartas',S2:'2º das quartas',S3:'3º das quartas',S4:'4º das quartas',Wsf1:'Vencedor semi 1',Wsf2:'Vencedor semi 2',A1:'1º do Grupo A',A2:'2º do Grupo A',B1:'1º do Grupo B',B2:'2º do Grupo B'};
@@ -856,6 +858,7 @@ function vTabela(comp){
   } else {
     body=bracket(comp);
   }
+  if(UI.cat==='q1'&&UI.tview!=='mata')body=AVISO_B+body;
   return `${UI.sim?simBar():''}<section><div class="sh"><h2>Classificação · ${esc(C.nome)}</h2><span class="r">${comp.done?'1ª fase encerrada':'atualizada a cada súmula'}</span></div>
   <div class="tabs2" role="group">${views.map(([k,l])=>`<button class="fbtn only" data-act="tview" data-k="${k}" aria-pressed="${UI.tview===k}">${l}</button>`).join('')}</div>
   <div style="display:grid;gap:14px" id="tbody">${body}</div></section>
@@ -867,13 +870,13 @@ function kmatch(m,comp){
   const row=(key,slot,side)=>{const tbd=!key;const w=k.win&&key===k.win;
     const sc=o?(side==='a'?o.h:o.a):'';const pn=o&&o.pen&&o.h===o.a&&o.pen.h!=null?`<small>(${side==='a'?o.pen.h:o.pen.a})</small>`:'';
     return `<div class="kr ${tbd?'tbd':''} ${w?'w':''}">${crest(key,'cr sm')}<b>${esc(key?clubName(key):SLOT_LBL[slot]||'A definir')}</b><span class="s">${sc}${pn}</span></div>`};
-  return `<button class="km" data-act="match" data-id="${m.id}"><div class="kh"><span>${fmtDay(m)} · ${fmtHr(m.h)}</span><span>${k.proj?'projeção':''}</span></div>${row(k.a,m.sa,'a')}${row(k.b,m.sb,'b')}</button>`;
+  return `<button class="km" data-act="match" data-id="${m.id}"><div class="kh"><span>${fmtDay(m)} · ${m.kid&&m.kid.startsWith('qf')?'horário a confirmar':fmtHr(m.h)}</span><span>${k.proj?'projeção':''}</span></div>${row(k.a,m.sa,'a')}${row(k.b,m.sb,'b')}</button>`;
 }
 function bracket(comp){
   const C=CATS[UI.cat];const ko=C.list.filter(m=>m.ko);
   const col=(f,t)=>`<div class="col"><h4>${t}</h4>${ko.filter(m=>m.fase===f).map(m=>kmatch(m,comp)).join('')}</div>`;
   const champ=comp.champ?`<div class="champ">${TROPHY}<div><span class="eyebrow">Campeão${UI.sim?' (simulação)':''}</span><b>${esc(clubName(comp.champ))}</b><span class="muted">Vice: ${esc(clubName(comp.vice))} · Prêmio ${esc(C.premio[0])}</span></div></div>`:'';
-  return `${champ}${!comp.done?`<div class="projbox"><b>Projeção · se a 1ª fase terminasse hoje</b><span>Montada com ${comp.played} de ${comp.total} jogos da 1ª fase, pela classificação atual e pelos critérios do Art. 20. Muda a cada rodada; os confrontos oficiais só ficam definidos quando a 1ª fase terminar.</span></div>`:''}
+  return `${C.fmt==='q'?AVISO_QF:''}${champ}${!comp.done?`<div class="projbox"><b>Projeção · se a 1ª fase terminasse hoje</b><span>Montada com ${comp.played} de ${comp.total} jogos da 1ª fase, pela classificação atual e pelos critérios do Art. 20. Muda a cada rodada; os confrontos oficiais só ficam definidos quando a 1ª fase terminar.</span></div>`:''}
    <div class="bracket"><div class="br ${C.fmt==='v'?'v':''}">${C.fmt==='q'?col('Quartas','Quartas de final'):''}${col('Semifinal','Semifinais')}${col('Final','Final · 20/12')}</div></div>
    ${C.fmt==='q'?'<p class="note">Semifinal: os 4 vencedores das quartas são reordenados pela campanha da 1ª fase. 2º × 3º em 12/12 e 1º × 4º em 13/12, como na tabela oficial.</p>':''}`;
 }
