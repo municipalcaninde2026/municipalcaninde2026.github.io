@@ -509,8 +509,8 @@ const ADIADO = {'q1-5':{de:'04/11',motivo:'Jogo adiado de 04/11 para 05/11'},'q2
 const KO_LOCK={}; // liberado após a decisão da Comissão (Parecer nº 003/2026, 01/12)
 // Perda dos pontos conquistados por escalação de atleta suspenso (Art. 24 §2) — Parecer nº 003/2026, de 01/12. Placar de campo mantido; adversário não ganha pontos.
 const PERDA_PTS={q1:{'q1-15':'h','q1-16':'a'}};
-const hrOf=m=>m&&m.ko&&/^qf/.test(m.kid||'')?'a confirmar':fmtHr(m.h);
-const AVISO_QF='<p class="warn"><b>Comunicado da Comissão Organizadora (01/12):</b> a Comissão decidiu os casos do Grupo B (Parecer nº 003/2026) e os confrontos das quartas do 1º Quadro estão definidos pela classificação final. Datas previstas: 03, 04, 05 e 06/12. Horários a confirmar pela Comissão Organizadora.</p>';
+const hrOf=m=>fmtHr(m.h);
+const AVISO_QF='<p class="warn"><b>Comunicado da Comissão Organizadora (01/12):</b> a Comissão decidiu os casos do Grupo B (Parecer nº 003/2026) e os confrontos das quartas do 1º Quadro estão definidos pela classificação final, nas datas de 03, 04, 05 e 06/12, às 20h30, horário da tabela oficial.</p>';
 const AVISO_B='<p class="warn"><b>Decisão da Comissão Organizadora (Parecer nº 003/2026, 01/12):</b> por escalação de atleta suspenso (Art. 24 §2), o Capim Grosso perde 1 ponto (Capim Grosso 2 × 2 América) e o União Canindé perde 3 pontos (Alto Bonito 3 × 6 União Canindé). Os placares de campo foram mantidos e os adversários não recebem pontos adicionais. A tabela já mostra a pontuação atualizada.</p>';
 const APOIO_WHATS='5579999111241', APOIO_FONE='(79) 99911-1241';
 const SPONSORS=[{k:'77-promocoes',n:'77 Promoções'},{k:'adriano-farma',n:'Adriano Farma'},{k:'amigos-da-refrigeracao',n:'Amigos da Refrigeração'},{k:'betogas',n:'BetoGás'},{k:'branco-de-artur',n:'Branco de Artur'},{k:'rildo-joaquim',n:'Vereador Rildo Joaquim'},{k:'dt-estetica',n:'DT Estética Automotiva'},{k:'g9-fitness',n:'G9 Fitness'},{k:'isaias-multimarcas',n:'Isaías Multimarcas'},{k:'jucimar',n:'Jucimar Mototáxi'},{k:'kiss-modas',n:'Kiss Modas'},{k:'clenia-ventura',n:'Clênia Ventura Estética'},{k:'copa-de-vaquejada',n:'Copa de Vaquejada'},{k:'mercadinho-lisboa',n:'Mercadinho Lisboa'},{k:'rancho-novo-horizonte',n:'Rancho Novo Horizonte'},{k:'tavares-oliveira',n:'Tavares & Oliveira'},{k:'vavazinho',n:'Vereador Vavazinho da Ambulância'},{k:'emanoel-aleixo',n:'Emanoel Aleixo'},{k:'wilton-da-nova-vida',n:'Wilton da Nova Vida'},{k:'renato-rodrigues',n:'Renato Rodrigues'},{k:'hub-sertao-conecta',n:'HUB Sertão Conecta'}];
@@ -742,7 +742,7 @@ function vInicio(comp){
       <div class="vs"><div class="t l">${crest(A.k,'cr lg')}<b>${esc(A.n)}</b></div>
        <div class="mid"><span class="hr">${hrOf(nx)}</span><small>${WDL[nx.dt.getDay()]}, ${nx.dt.getDate()} ${MES[nx.dt.getMonth()]}</small></div>
        <div class="t r">${crest(B.k,'cr lg')}<b>${esc(B.n)}</b></div></div>
-      ${nx.ko&&/^qf/.test(nx.kid||'')?'<p class="note">Data prevista pela Comissão Organizadora. Horário a confirmar.</p>':`<div class="cd" id="cd" data-t="${nx.dt.getTime()}"><div><b data-u="d">0</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>`}
+      ${`<div class="cd" id="cd" data-t="${nx.dt.getTime()}"><div><b data-u="d">0</b><span>dias</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div>`}
       <div class="meta"><span>${ICON.pin}Estádio André Avelino “Andrezão”</span><span>${ICON.clock}${esc(C.dur)}</span></div>
       <div class="row"><button class="btn sm ghost" data-act="match" data-id="${nx.id}">Detalhes do jogo</button><button class="btn sm ghost" data-act="tab" data-tab="jogos">Ver tabela completa</button></div>
     </div></section>`;
