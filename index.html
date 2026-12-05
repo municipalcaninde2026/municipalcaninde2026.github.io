@@ -589,12 +589,19 @@ function compute(ck,R){
     for(const g in groups){slots[g+'1']=groups[g][0].k;slots[g+'2']=groups[g][1].k}
   }
   const rankOf={}; ['G1','G2','G3','G4','G5','G6','T1','T2'].forEach((s,i)=>{if(slots[s])rankOf[slots[s]]=i});
-  const ko={};
+  const ko={}; let semi=[];
   const team=(m,s)=>slots[s]||null;
   C.list.filter(m=>m.ko).forEach(m=>{
     if(m.kid==='sf1'&&C.fmt==='q'){
       const qw=['qf1','qf2','qf3','qf4'].map(q=>ko[q]&&ko[q].win).filter(Boolean);
-      if(qw.length===4){qw.sort((a,b)=>rankOf[a]-rankOf[b]);qw.forEach((k,i)=>slots['S'+(i+1)]=k)}
+      // Comunicado Oficial nº 003/2026: soma 1ª fase + quartas; pênaltis valem como empate (1 ponto)
+      const st={}; qw.forEach(k=>{st[k]=Object.assign({},rows[k],{form:[]})});
+      ['qf1','qf2','qf3','qf4'].forEach(q=>{const K=ko[q]; if(!K||!K.a||!K.b) return; const o=outcome(null,K.r); if(!o) return;
+        [[K.a,o.h,o.a,'h'],[K.b,o.a,o.h,'a']].forEach(([k,gf,ga,sd])=>{const x=st[k]; if(!x) return; x.J++;x.GP+=gf;x.GC+=ga;x.SG=x.GP-x.GC;
+          if(gf>ga){x.V++;x.P+=3}else if(gf<ga){x.D++}else{x.E++;x.P++}
+          ((K.r&&K.r.cards)||[]).forEach(c=>{if(c.t===sd){if(c.c==='r')x.CV++;else x.CA++}});});});
+      semi=Object.values(st).sort(cmp);
+      if(qw.length===4) semi.forEach((x,i)=>slots['S'+(i+1)]=x.k);
     }
     if(m.kid==='f'){['sf1','sf2'].forEach(s=>{if(ko[s]&&ko[s].win)slots['W'+s]=ko[s].win})}
     const LK=KO_LOCK[ck]&&/^qf/.test(m.kid);
@@ -604,7 +611,7 @@ function compute(ck,R){
     ko[m.kid]={a,b,r,win:ws?(ws==='h'?a:b):null,proj};
   });
   const champ = ko.f&&ko.f.win||null; const vice = champ?(ko.f.a===champ?ko.f.b:ko.f.a):null;
-  return {rows,groups,geral,thirds,slots,ko,done,played,total,champ,vice};
+  return {rows,groups,geral,thirds,slots,ko,done,played,total,champ,vice,semi};
 }
 function sides(m,comp){ // times de um jogo (resolve mata-mata)
   if(!m.ko) return {a:m.home,b:m.away,proj:false};
@@ -878,13 +885,18 @@ function kmatch(m,comp){
     return `<div class="kr ${tbd?'tbd':''} ${w?'w':''}">${crest(key,'cr sm')}<b>${esc(key?clubName(key):SLOT_LBL[slot]||'A definir')}</b><span class="s">${sc}${pn}</span></div>`};
   return `<button class="km" data-act="match" data-id="${m.id}"><div class="kh"><span>${fmtDay(m)} · ${fmtHr(m.h)}</span><span>${k.proj?'projeção':''}</span></div>${row(k.a,m.sa,'a')}${row(k.b,m.sb,'b')}</button>`;
 }
+function semiTable(comp){
+  const L=comp.semi||[], n=L.length;
+  const tb=n?`<div class="tw"><table class="cl"><caption>Classificação dos semifinalistas<small>${n<4?`parcial · ${n} de 4 classificados`:'1º × 4º e 2º × 3º'}</small></caption><thead><tr><th class="tm">Equipe</th><th>P</th><th>J</th><th>V</th><th>SG</th><th>GP</th><th>GC</th></tr></thead><tbody>${L.map((x,i)=>`<tr><td class="tm"><span class="pos">${i+1}</span>${crest(x.k,'cr sm')}<b>${esc(clubName(x.k))}</b></td><td><b>${x.P}</b></td><td>${x.J}</td><td>${x.V}</td><td>${x.SG>0?'+':''}${x.SG}</td><td>${x.GP}</td><td>${x.GC}</td></tr>`).join('')}</tbody></table></div>`:'';
+  return `<section style="margin-top:14px">${tb}<p class="note"><b>Comunicado Oficial nº 003/2026 (03/12):</b> a ordem dos semifinalistas soma os pontos da 1ª fase e das quartas (vitória 3, empate 1). Quem passa nos pênaltis fica com 1 ponto, o do empate. Empate na soma: critérios do Art. 20. Semifinais: 2º × 3º em 12/12 e 1º × 4º em 13/12.</p></section>`;
+}
 function bracket(comp){
   const C=CATS[UI.cat];const ko=C.list.filter(m=>m.ko);
   const col=(f,t)=>`<div class="col"><h4>${t}</h4>${ko.filter(m=>m.fase===f).map(m=>kmatch(m,comp)).join('')}</div>`;
   const champ=comp.champ?`<div class="champ">${TROPHY}<div><span class="eyebrow">Campeão${UI.sim?' (simulação)':''}</span><b>${esc(clubName(comp.champ))}</b><span class="muted">Vice: ${esc(clubName(comp.vice))} · Prêmio ${esc(C.premio[0])}</span></div></div>`:'';
   return `${C.fmt==='q'?AVISO_QF:''}${champ}${!comp.done?`<div class="projbox"><b>Projeção · se a 1ª fase terminasse hoje</b><span>Montada com ${comp.played} de ${comp.total} jogos da 1ª fase, pela classificação atual e pelos critérios do Art. 20. Muda a cada rodada; os confrontos oficiais só ficam definidos quando a 1ª fase terminar.</span></div>`:''}
    <div class="bracket"><div class="br ${C.fmt==='v'?'v':''}">${C.fmt==='q'?col('Quartas','Quartas de final'):''}${col('Semifinal','Semifinais')}${col('Final','Final · 20/12')}</div></div>
-   ${C.fmt==='q'?'<p class="note">Semifinal: os 4 vencedores das quartas são reordenados pela campanha da 1ª fase. 2º × 3º em 12/12 e 1º × 4º em 13/12, como na tabela oficial.</p>':''}`;
+   ${C.fmt==='q'?semiTable(comp):''}`;
 }
 function vDestaques(comp){
   const C=CATS[UI.cat],R=RES();
