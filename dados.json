@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-01T20:30:00-03:00",
+ "updatedAt": "2026-12-05T16:55:00-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8145,6 +8145,22 @@
    },
    "obs": "Empate sem gols. Capitães: Jardel (Futfisio) e Adisson (Cuiabá). Alguns números da relação estão rasurados na súmula. Cartões lançados pelo número da camisa anotado na súmula.",
    "at": "2026-11-30T09:45:00-03:00"
+  },
+  "q1-qf1": {
+   "h": 1,
+   "a": 2,
+   "goals": [],
+   "cards": [],
+   "obs": "Quartas de final: Capim Grosso venceu o Red Bull por 2 × 1 e vai à semifinal.",
+   "at": "2026-12-05T16:55:00-03:00"
+  },
+  "q1-qf2": {
+   "h": 2,
+   "a": 1,
+   "goals": [],
+   "cards": [],
+   "obs": "Quartas de final: Futfisio venceu o América por 2 × 1 e vai à semifinal.",
+   "at": "2026-12-05T16:55:00-03:00"
   }
  }
 }
