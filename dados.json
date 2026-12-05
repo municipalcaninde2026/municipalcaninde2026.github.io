@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-05T16:58:57-03:00",
+ "updatedAt": "2026-12-05T16:59:52-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8147,7 +8147,7 @@
    "at": "2026-11-30T09:45:00-03:00"
   },
   "q1-qf1": {
-   "h": 1,
+   "h": 0,
    "a": 2,
    "goals": [
     {
@@ -8187,8 +8187,8 @@
      "tp": 2
     }
    ],
-   "obs": "Quartas de final: Capim Grosso venceu o Red Bull por 2 × 1 e vai à semifinal. A súmula registra só os dois gols do Capim Grosso (#33 no 1º tempo e #15 no 2º); o gol do Red Bull não foi anotado. Há um amarelo do Capim Grosso no 1º tempo rasurado e ilegível. Gols e cartões lançados pelo número da camisa anotado na súmula.",
-   "at": "2026-12-05T16:58:57-03:00",
+   "obs": "Quartas de final: Capim Grosso venceu o Red Bull por 2 × 0 e vai à semifinal. Gols de Luciano Alves (#33) no 1º tempo e Givaldo Antônio (#15) no 2º. Há um amarelo do Capim Grosso no 1º tempo rasurado e ilegível. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-05T16:59:52-03:00",
    "sumula": [
     "sumulas/q1-qf1-1.jpg"
    ],
