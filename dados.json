@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-05T16:59:52-03:00",
+ "updatedAt": "2026-12-06T13:44:55-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8545,6 +8545,14 @@
    },
    "obs": "Quartas de final: Agrovila venceu o Alto Bonito por 2 × 0 (gols no 1º tempo) e vai à semifinal. Pedro Igor (#13, Agrovila) levou o 2º amarelo e foi expulso no 2º tempo. Capitães: Hugo Feitosa (Agrovila) e Alex Teixeira (Alto Bonito). Gols e cartões lançados pelo número da camisa anotado na súmula.",
    "at": "2026-12-05T16:58:57-03:00"
+  },
+  "q1-qf3": {
+   "h": 5,
+   "a": 0,
+   "goals": [],
+   "cards": [],
+   "obs": "Quartas de final: Agrovila goleou o Canadá por 5 × 0 e vai à semifinal. Resultado informado pela organização; autores dos gols e cartões serão lançados quando a súmula for recebida.",
+   "at": "2026-12-06T13:44:55-03:00"
   }
  }
 }
