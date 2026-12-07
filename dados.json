@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-06T13:44:55-03:00",
+ "updatedAt": "2026-12-07T00:11:45-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8553,6 +8553,27 @@
    "cards": [],
    "obs": "Quartas de final: Agrovila goleou o Canadá por 5 × 0 e vai à semifinal. Resultado informado pela organização; autores dos gols e cartões serão lançados quando a súmula for recebida.",
    "at": "2026-12-06T13:44:55-03:00"
+  },
+  "q1-qf4": {
+   "h": 2,
+   "a": 3,
+   "goals": [
+    {
+     "t": "a",
+     "p": "#07 Breno Silva dos Santos"
+    },
+    {
+     "t": "a",
+     "p": "#09 Celso Henrique Melo de Almeida"
+    },
+    {
+     "t": "a",
+     "p": "#08 Tiago Noia Silva"
+    }
+   ],
+   "cards": [],
+   "obs": "Quartas de final: União Canindé venceu o Grêmio Capim Grosso por 3 × 2 e vai à semifinal. Gols do União informados pela equipe (Breno, Celsinho e Tiago); gols do Grêmio e cartões serão lançados quando a súmula for recebida.",
+   "at": "2026-12-07T00:11:45-03:00"
   }
  }
 }
