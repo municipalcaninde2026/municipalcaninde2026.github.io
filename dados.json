@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-07T00:11:45-03:00",
+ "updatedAt": "2026-12-13T08:22:27-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8574,6 +8574,14 @@
    "cards": [],
    "obs": "Quartas de final: União Canindé venceu o Grêmio Capim Grosso por 3 × 2 e vai à semifinal. Gols do União informados pela equipe (Breno, Celsinho e Tiago); gols do Grêmio e cartões serão lançados quando a súmula for recebida.",
    "at": "2026-12-07T00:11:45-03:00"
+  },
+  "q1-sf1": {
+   "h": 1,
+   "a": 2,
+   "goals": [],
+   "cards": [],
+   "obs": "Semifinal: Capim Grosso venceu o Futfisio por 2 × 1 e está na final de 20/12. Resultado informado pela organização; autores dos gols e cartões serão lançados quando a súmula for recebida.",
+   "at": "2026-12-13T08:22:27-03:00"
   }
  }
 }
