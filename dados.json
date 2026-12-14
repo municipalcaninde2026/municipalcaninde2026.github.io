@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-13T08:22:27-03:00",
+ "updatedAt": "2026-12-14T14:47:07-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -8325,10 +8325,201 @@
   "q1-qf2": {
    "h": 2,
    "a": 1,
-   "goals": [],
-   "cards": [],
-   "obs": "Quartas de final: Futfisio venceu o América por 2 × 1 e vai à semifinal.",
-   "at": "2026-12-05T16:55:00-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#13 Bruno Lima da Silva",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#09 Geovani Geralcino Monteiro Lima",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#07",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "a",
+     "p": "#01 José Adailton Fontes Capela",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#08 João Pedro Araújo Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#06 Jefersson Rodrigues de Almeida",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#09 Geovani Geralcino Monteiro Lima",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Eliedson Rodrigues de Melo Júnior",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#04 Raul de Lima Meneses",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#10 Wedson Silva Santos",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "obs": "Quartas de final: Futfisio venceu o América por 2 × 1 e foi à semifinal. O gol do Futfisio no 2º tempo está anotado com o nº 07, que não aparece na lista do Futfisio. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "atletas": {
+    "h": [
+     [
+      "03",
+      "Saulo Araújo Fontes"
+     ],
+     [
+      "04",
+      "Rodrigo Barreto Góis de Souza"
+     ],
+     [
+      "14",
+      "Edson Dhyego Mariano Silva"
+     ],
+     [
+      "13/21",
+      "Bruno Lima da Silva"
+     ],
+     [
+      "09",
+      "Carlos Daniel Santana Santos"
+     ],
+     [
+      "21",
+      "Diego Alves de Lima"
+     ],
+     [
+      "06",
+      "Jefersson Rodrigues de Almeida"
+     ],
+     [
+      "18",
+      "Marcelo Bento de Andrade"
+     ],
+     [
+      "20/21",
+      "Rafael Alves da Silva"
+     ],
+     [
+      "05/15",
+      "Joeverton Silva dos Santos"
+     ],
+     [
+      "11",
+      "Ryan Santos Inocêncio"
+     ],
+     [
+      "10",
+      "Claudemi Félix da Silva"
+     ],
+     [
+      "08",
+      "Matheus dos Anjos Silva"
+     ],
+     [
+      "22",
+      "Guilherme dos Santos Santana"
+     ]
+    ],
+    "a": [
+     [
+      "02",
+      "José Maria Gregório Júnior"
+     ],
+     [
+      "06/14",
+      "João Victor Ferreira da Silva"
+     ],
+     [
+      "04",
+      "Raul de Lima Meneses"
+     ],
+     [
+      "05",
+      "Pablo Henrique Feitosa Santos"
+     ],
+     [
+      "14",
+      "Widley Marlon Felipe Silveira Freitas"
+     ],
+     [
+      "08/05",
+      "João Pedro Araújo Silva"
+     ],
+     [
+      "10",
+      "Wedson Silva Santos"
+     ],
+     [
+      "07",
+      "David Eduardo Almeida Souza"
+     ],
+     [
+      "11/18",
+      "Eliedson Rodrigues de Melo Júnior"
+     ],
+     [
+      "13",
+      "William dos Santos Silva"
+     ],
+     [
+      "01",
+      "José Adailton Fontes Capela"
+     ],
+     [
+      "15/13",
+      "Franklin Eduardo Silva França"
+     ],
+     [
+      "20",
+      "Albert Kainã Caetano Alves"
+     ],
+     [
+      "09",
+      "Geovani Geralcino Monteiro Lima"
+     ],
+     [
+      "19/07",
+      "João Gabriel Paiva Marinho Britto"
+     ],
+     [
+      "18",
+      "Renato Gomes"
+     ]
+    ]
+   },
+   "info": {
+    "mesario": "Bil Léo"
+   },
+   "sumula": [
+    "sumulas/q1-qf2-1.jpg"
+   ]
   },
   "q2-qf1": {
    "h": 2,
@@ -8549,39 +8740,2056 @@
   "q1-qf3": {
    "h": 5,
    "a": 0,
-   "goals": [],
-   "cards": [],
-   "obs": "Quartas de final: Agrovila goleou o Canadá por 5 × 0 e vai à semifinal. Resultado informado pela organização; autores dos gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-12-06T13:44:55-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#10 Wesley Assis da Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#22 Pablo Henrique Rodrigues Nobre",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#10 Wesley Assis da Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#10 Wesley Assis da Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#08 Francescoli Alves Oliveira da Silva",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "a",
+     "p": "#02 Valdomiro da Silva Santos",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#21 Antônio Henrique Santos Souza",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#02 Valdomiro da Silva Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#02 Valdomiro da Silva Santos",
+     "c": "r",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#09 Nadson dos Santos Silva",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "obs": "Quartas de final: Agrovila goleou o Canadá por 5 × 0, com três gols de Wesley Assis (#10). Valdomiro (#02, Canadá) levou o 2º amarelo e foi expulso. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "atletas": {
+    "h": [
+     [
+      "18/13",
+      "Robson Assis da Silva"
+     ],
+     [
+      "07/09",
+      "Wosley Assis da Silva"
+     ],
+     [
+      "08",
+      "Francescoli Alves Oliveira da Silva"
+     ],
+     [
+      "03",
+      "Wesley Vinícius Fonseca Pereira"
+     ],
+     [
+      "20",
+      "Erik Cauã Martins Santos"
+     ],
+     [
+      "01",
+      "José Rafael Gomes Junior"
+     ],
+     [
+      "04/06",
+      "Sidney Pereira Venuto"
+     ],
+     [
+      "22/14",
+      "Pablo Henrique Rodrigues Nobre"
+     ],
+     [
+      "10/16",
+      "Wesley Assis da Silva"
+     ],
+     [
+      "11/02",
+      "Wanderson Assis da Silva"
+     ],
+     [
+      "09",
+      "José Douglas Tavares de Melo"
+     ],
+     [
+      "02",
+      "Francisco Barbosa Rios"
+     ],
+     [
+      "05",
+      "Sérgio Gomes do Nascimento"
+     ],
+     [
+      "06",
+      "Gabriel Henrique Santos Fernandes"
+     ],
+     [
+      "15",
+      "Gilmar Gomes Silva"
+     ],
+     [
+      "16",
+      "Leandro Alexandrino dos Santos"
+     ],
+     [
+      "17",
+      "Maycon Junior Rodrigues da Silva"
+     ],
+     [
+      "14",
+      "Luiz Marcos Caetano Filho"
+     ],
+     [
+      "12",
+      "Pietro Guilherme de Jesus Santos"
+     ],
+     [
+      "13",
+      "Hugo Feitosa Furtado"
+     ]
+    ],
+    "a": [
+     [
+      "21",
+      "Antônio Henrique Santos Souza"
+     ],
+     [
+      "07/03",
+      "José Edinaldo Firmino"
+     ],
+     [
+      "15",
+      "Everton Rocha Santos"
+     ],
+     [
+      "04",
+      "João Paulo Almeida Gomes"
+     ],
+     [
+      "10/18",
+      "Alex Junior de Lima Silva"
+     ],
+     [
+      "06",
+      "Camargo Pereira Lourenço"
+     ],
+     [
+      "18",
+      "Vitor Junior Aragão da Penha"
+     ],
+     [
+      "09",
+      "Nadson dos Santos Silva"
+     ],
+     [
+      "14",
+      "Henrique da Silva Santos"
+     ],
+     [
+      "02",
+      "Valdomiro da Silva Santos"
+     ],
+     [
+      "11",
+      "Francielio de Assis Gonçalves"
+     ],
+     [
+      "27",
+      "Silas Cauê Ventura Brito"
+     ],
+     [
+      "20/17",
+      "Jaelson dos S. Torres"
+     ],
+     [
+      "17",
+      "Wanderson Félix"
+     ],
+     [
+      "03",
+      "Cristiano Silva do Carmo"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "17:48",
+    "mesario": "Iranildo"
+   },
+   "sumula": [
+    "sumulas/q1-qf3-1.jpg"
+   ]
   },
   "q1-qf4": {
    "h": 2,
    "a": 3,
    "goals": [
     {
-     "t": "a",
-     "p": "#07 Breno Silva dos Santos"
+     "t": "h",
+     "p": "#10 Alexssandro Silva de Souza",
+     "tp": 1
     },
     {
      "t": "a",
-     "p": "#09 Celso Henrique Melo de Almeida"
+     "p": "#11 Breno Silva dos Santos",
+     "tp": 1
     },
     {
      "t": "a",
-     "p": "#08 Tiago Noia Silva"
+     "p": "#08 Tiago Noia Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#12 João Batista Cabral da Silva",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "Contra: #02 Wemersson de Araújo Silva",
+     "tp": 2,
+     "og": true
     }
    ],
-   "cards": [],
-   "obs": "Quartas de final: União Canindé venceu o Grêmio Capim Grosso por 3 × 2 e vai à semifinal. Gols do União informados pela equipe (Breno, Celsinho e Tiago); gols do Grêmio e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-12-07T00:11:45-03:00"
+   "cards": [
+    {
+     "t": "h",
+     "p": "#12 João Batista Cabral da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#10 Luiz Guilherme Bezerra Souza",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#06 Cleiton Vieira Freitas",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#14 Ryckelme da Silva Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#09 Celso Henrique Melo de Almeida",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "obs": "Quartas de final: União Canindé venceu o Grêmio Capim Grosso por 3 × 2 e foi à semifinal. Gols do União: Breno (#11) e Tiago Noia (#08) no 1º tempo; o 3º gol, no 2º tempo, está anotado na súmula como \"c2\" (gol contra do camisa 02 do Grêmio). Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "atletas": {
+    "h": [
+     [
+      "11",
+      "Dario Fernando Silva Ferreira"
+     ],
+     [
+      "07",
+      "Wagner Antônio Marinho de Souza"
+     ],
+     [
+      "08",
+      "Saniel Antônio da Silva"
+     ],
+     [
+      "03",
+      "Cristiano Alves da Silva"
+     ],
+     [
+      "10",
+      "Alexssandro Silva de Souza"
+     ],
+     [
+      "14/17",
+      "Galileu Costa Valença"
+     ],
+     [
+      "13",
+      "Emanoel Gomes da Silva"
+     ],
+     [
+      "20",
+      "Ruan Gabriel Souza Oliveira"
+     ],
+     [
+      "12",
+      "João Batista Cabral da Silva"
+     ],
+     [
+      "23",
+      "Antônio Dionísio da Silva Neto"
+     ],
+     [
+      "18",
+      "Diel dos Santos Silva"
+     ],
+     [
+      "19",
+      "Clebson Tavares Lima"
+     ],
+     [
+      "25",
+      "Flávio Henrique Gomes Feitosa"
+     ],
+     [
+      "02",
+      "Wemersson de Araújo Silva"
+     ],
+     [
+      "06/11",
+      "Cleiton Vieira Freitas"
+     ],
+     [
+      "17",
+      "Jesenildo Lima"
+     ],
+     [
+      "21",
+      "Anderson Estavão"
+     ],
+     [
+      "01",
+      "Luciano Gomes"
+     ]
+    ],
+    "a": [
+     [
+      "11",
+      "Breno Silva dos Santos"
+     ],
+     [
+      "08/17",
+      "Tiago Noia Silva"
+     ],
+     [
+      "10",
+      "Luiz Guilherme Bezerra Souza"
+     ],
+     [
+      "03",
+      "Emmanuel Sarmento Oliveira"
+     ],
+     [
+      "01",
+      "Cícero Gonçalves Correia"
+     ],
+     [
+      "14",
+      "Ryckelme da Silva Santos"
+     ],
+     [
+      "13",
+      "Isaías Sobral dos Santos"
+     ],
+     [
+      "04",
+      "André Luiz dos Santos Rodrigues"
+     ],
+     [
+      "12",
+      "Galdene de Souza Almeida"
+     ],
+     [
+      "09",
+      "Celso Henrique Melo de Almeida"
+     ],
+     [
+      "06",
+      "Kauan Matheus dos Santos Marques"
+     ],
+     [
+      "05",
+      "Vinícius Guilherme Alves Lima"
+     ],
+     [
+      "07/14",
+      "Henrique Siqueira dos Santos"
+     ],
+     [
+      "17",
+      "Manoel Henrique de Oliveira Silva"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "17:52",
+    "mesario": "Iranildo"
+   },
+   "sumula": [
+    "sumulas/q1-qf4-1.jpg"
+   ]
   },
   "q1-sf1": {
    "h": 1,
    "a": 2,
-   "goals": [],
-   "cards": [],
-   "obs": "Semifinal: Capim Grosso venceu o Futfisio por 2 × 1 e está na final de 20/12. Resultado informado pela organização; autores dos gols e cartões serão lançados quando a súmula for recebida.",
-   "at": "2026-12-13T08:22:27-03:00"
+   "goals": [
+    {
+     "t": "h",
+     "p": "#21 Diego Alves de Lima",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#10 Antônio Genison Alves da Silva",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#08 Robert Alves Silva",
+     "tp": 1
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#21 Diego Alves de Lima",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#08 Matheus dos Anjos Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#04 Rodrigo Barreto Góis de Souza",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#03 Saulo Araújo Fontes",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#03 Saulo Araújo Fontes",
+     "c": "r",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#06 Anderson dos Santos Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#05 Lucas Marques da Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Erasmo Mariano de Souza Neto",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#02 Matheus Sousa Vieira",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "obs": "Semifinal: Capim Grosso venceu o Futfisio por 2 × 1 e está na final. Relatório do árbitro: aos 12 min do 2º tempo, Harrison (Capim Grosso) entregou uma garrafa d'água alegando que o auxiliar técnico adversário teria colocado Dramin (remédio para enjoo); ao final, Saulo (#03, Futfisio) recebeu amarelo por descontrole e, em seguida, foi expulso com vermelho direto por empurrar o árbitro. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "atletas": {
+    "h": [
+     [
+      "03",
+      "Saulo Araújo Fontes"
+     ],
+     [
+      "04",
+      "Rodrigo Barreto Góis de Souza"
+     ],
+     [
+      "06/14",
+      "Edson Dhyego Mariano Silva"
+     ],
+     [
+      "13",
+      "Bruno Lima da Silva"
+     ],
+     [
+      "21",
+      "Diego Alves de Lima"
+     ],
+     [
+      "22/19",
+      "Jefersson Rodrigues de Almeida"
+     ],
+     [
+      "15",
+      "Marcelo Bento de Andrade"
+     ],
+     [
+      "09",
+      "Rafael Alves da Silva"
+     ],
+     [
+      "05/13",
+      "Joeverton Silva dos Santos"
+     ],
+     [
+      "11/07",
+      "Ryan Santos Inocêncio"
+     ],
+     [
+      "10",
+      "Claudemi Félix da Silva"
+     ],
+     [
+      "08",
+      "Matheus dos Anjos Silva"
+     ],
+     [
+      "19",
+      "Guilherme dos Santos Santana"
+     ],
+     [
+      "14",
+      "Wesley Henrique"
+     ],
+     [
+      "18",
+      "Jardson Evangelista"
+     ],
+     [
+      "07",
+      "Igor de Jesus"
+     ]
+    ],
+    "a": [
+     [
+      "06",
+      "Anderson dos Santos Silva"
+     ],
+     [
+      "14",
+      "Natanaelson Rodrigues Cruz"
+     ],
+     [
+      "04",
+      "Ryan da Costa Gomes"
+     ],
+     [
+      "16",
+      "Pauleandro dos Santos"
+     ],
+     [
+      "23",
+      "Harrison Rodrigues Nobre"
+     ],
+     [
+      "02",
+      "Matheus Sousa Vieira"
+     ],
+     [
+      "11/15",
+      "Erasmo Mariano de Souza Neto"
+     ],
+     [
+      "21",
+      "Maxsuel Oliveira Cruz"
+     ],
+     [
+      "18",
+      "José Denis Bernardino Gomes"
+     ],
+     [
+      "20/19",
+      "Jean Cássio dos Santos"
+     ],
+     [
+      "05",
+      "Lucas Marques da Silva"
+     ],
+     [
+      "03",
+      "Edilson Vieira da Silva"
+     ],
+     [
+      "07",
+      "Sidney Carlos Ribeiro"
+     ],
+     [
+      "08",
+      "Robert Alves Silva"
+     ],
+     [
+      "10",
+      "Antônio Genison Alves da Silva"
+     ],
+     [
+      "19",
+      "Rosiel Rodrigues"
+     ],
+     [
+      "15",
+      "Luciano Alves"
+     ],
+     [
+      "12",
+      "Acássio Ferreira"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "19:38",
+    "mesario": "Iranildo"
+   },
+   "sumula": [
+    "sumulas/q1-sf1-1.jpg",
+    "sumulas/q1-sf1-2.jpg"
+   ]
+  },
+  "q2-qf2": {
+   "h": 1,
+   "a": 1,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#09 Edenilson Ramos dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#11 Guilherme Santos Melo",
+     "tp": 1
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#10 José Gabriel Bezerra da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#02 Ruan de Jesus Martins",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#06 Adeilson da Silva",
+     "c": "y",
+     "tp": 1
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "71",
+      "Mateus Marques dos Santos"
+     ],
+     [
+      "18/19",
+      "Marcelo Agusto Alves dos Santos"
+     ],
+     [
+      "17",
+      "Maciel dos Santos"
+     ],
+     [
+      "08",
+      "Emerson Alves dos Santos"
+     ],
+     [
+      "11",
+      "Adrieu Evangelista dos Santos"
+     ],
+     [
+      "05",
+      "Lucas Jacinto de Meneses"
+     ],
+     [
+      "02",
+      "Eronias Viana dos Santos"
+     ],
+     [
+      "09",
+      "Edenilson Ramos dos Santos"
+     ],
+     [
+      "15",
+      "Matheus Ramos dos Santos"
+     ],
+     [
+      "14",
+      "Helbert Cavalcante da Cruz"
+     ],
+     [
+      "19",
+      "Gabriel Miguel da Silva"
+     ],
+     [
+      "04",
+      "Pedro Lucas Souza da Silva"
+     ],
+     [
+      "03",
+      "Lázaro Evangelista dos Santos"
+     ],
+     [
+      "13",
+      "Mardinio Bernardino Gomes"
+     ],
+     [
+      "10",
+      "José Gabriel Bezerra da Silva"
+     ],
+     [
+      "22/21",
+      "João Pedro Rodrigues da Silva"
+     ],
+     [
+      "06",
+      "Luciano Oliveira Santos"
+     ],
+     [
+      "21",
+      "Adiel dos Santos Lisboa"
+     ]
+    ],
+    "a": [
+     [
+      "01",
+      "Acácio Ferreira da Silva"
+     ],
+     [
+      "05/20",
+      "Rosinaldo Rodrigues dos Santos"
+     ],
+     [
+      "02/18",
+      "Ruan de Jesus Martins"
+     ],
+     [
+      "19",
+      "Davi Fabiano Silva Santos"
+     ],
+     [
+      "17",
+      "Lucas Yuri Bezerra Rodrigues"
+     ],
+     [
+      "09",
+      "Luan Silva Santos"
+     ],
+     [
+      "04",
+      "Mercio Ferreira Soares"
+     ],
+     [
+      "20",
+      "Jirlan Carlos Alves dos Santos"
+     ],
+     [
+      "06/16",
+      "Adeilson da Silva"
+     ],
+     [
+      "71",
+      "Fagner Junior Marques da Silva"
+     ],
+     [
+      "18",
+      "Jonatas Mikael Ferreira da Silva"
+     ],
+     [
+      "16",
+      "José Laison Soares dos Santos"
+     ],
+     [
+      "11",
+      "Guilherme Santos Melo"
+     ],
+     [
+      "08",
+      "José Leivinos Santos Silva"
+     ],
+     [
+      "03",
+      "Alexandre Medeiros dos Santos"
+     ],
+     [
+      "31",
+      "Renan da Silva Nunes"
+     ],
+     [
+      "10",
+      "Givaldo Antônio da Silva"
+     ],
+     [
+      "12",
+      "José David dos Santos"
+     ],
+     [
+      "14",
+      "Lucas Santos Silva"
+     ],
+     [
+      "13",
+      "José Anderson da Paz Silva"
+     ],
+     [
+      "07",
+      "Rosiel Rodrigues dos Santos Soares"
+     ],
+     [
+      "15",
+      "Luciano Alves Santos"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "19:20",
+    "mesario": "Bil Léo"
+   },
+   "obs": "Quartas de final: empate em 1 × 1 no tempo normal. O Lagoa do Frio se classificou nos pênaltis e jogou a semifinal; a súmula não traz o placar das cobranças. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "adv": "h",
+   "sumula": [
+    "sumulas/q2-qf2-1.jpg"
+   ]
+  },
+  "q2-qf3": {
+   "h": 2,
+   "a": 3,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#09 Robério Santos Pereira",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#09 Robério Santos Pereira",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "Contra: #15 Jardson Evangelista Lima",
+     "tp": 1,
+     "og": true
+    },
+    {
+     "t": "a",
+     "p": "Contra: #08 Uilton Santos da Silva",
+     "tp": 1,
+     "og": true
+    },
+    {
+     "t": "a",
+     "p": "#13 Diego Santos da Conceição",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#06 Vitor Hugo Lisboa da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#04",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#11 Igor de Jesus Leandro",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#20 Rafael Carvalho dos Reis",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#15 Jardson Evangelista Lima",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#20 Ronald Santos da Cruz",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "06",
+      "Vitor Hugo Lisboa da Silva"
+     ],
+     [
+      "05",
+      "Tarciano de Souza Silva"
+     ],
+     [
+      "17",
+      "Luozimario Gomes da Silva"
+     ],
+     [
+      "03",
+      "Luiz Henrique dos Santos Teixeira"
+     ],
+     [
+      "16",
+      "Júlio César Santos Bonfim"
+     ],
+     [
+      "13",
+      "Leandro dos Santos Conceição"
+     ],
+     [
+      "04",
+      "Wesley Henrique dos Santos"
+     ],
+     [
+      "11",
+      "Igor de Jesus Leandro"
+     ],
+     [
+      "10/16",
+      "Marcos Souza dos Santos"
+     ],
+     [
+      "08/18",
+      "Uilton Santos da Silva"
+     ],
+     [
+      "18",
+      "Miguel Otávio Cordeiro Mendonça"
+     ],
+     [
+      "20",
+      "Rafael Carvalho dos Reis"
+     ],
+     [
+      "14",
+      "Emerson Salustiano da Silva"
+     ],
+     [
+      "09",
+      "Robério Santos Pereira"
+     ],
+     [
+      "19",
+      "Leandro Gomes Silva"
+     ],
+     [
+      "07",
+      "José Rael Gomes dos Anjos"
+     ],
+     [
+      "15",
+      "Jardson Evangelista Lima"
+     ],
+     [
+      "01",
+      "Antônio Vilmar Veras Santos Filho"
+     ],
+     [
+      "22",
+      "Erivaldo Mendonça Santos"
+     ],
+     [
+      "21",
+      "Edson de Souza Bezerra"
+     ]
+    ],
+    "a": [
+     [
+      "13/14",
+      "Diego Santos da Conceição"
+     ],
+     [
+      "19",
+      "Marx Alves da Silva"
+     ],
+     [
+      "09/20",
+      "Wanderson Félix Lima"
+     ],
+     [
+      "08",
+      "Jaelson dos Santos Torres"
+     ],
+     [
+      "14",
+      "Izaelson Nunes"
+     ],
+     [
+      "18",
+      "Paulo Henrique Félix dos Santos"
+     ],
+     [
+      "06",
+      "Robson de Lima da Silva"
+     ],
+     [
+      "20",
+      "Ronald Santos da Cruz"
+     ],
+     [
+      "01",
+      "José Cleildo Vieira de Góis"
+     ],
+     [
+      "17",
+      "Luciano Souza de Oliveira"
+     ],
+     [
+      "03",
+      "Cristiano Silva do Carmo"
+     ],
+     [
+      "16",
+      "Bruno Sousa Andrade"
+     ],
+     [
+      "07/25",
+      "Samuel Nazaré dos Santos"
+     ],
+     [
+      "09",
+      "Jaelson Félix da Silva"
+     ],
+     [
+      "10",
+      "Alexsandro dos Santos Lima"
+     ],
+     [
+      "11",
+      "Gleison Santos de Sá"
+     ],
+     [
+      "25",
+      "Alisson Torres dos Santos"
+     ],
+     [
+      "22/19",
+      "Leandro Gonçalves da Silva"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "16:03",
+    "mesario": "Iranildo"
+   },
+   "obs": "Quartas de final: Cuiabá venceu o Futfisio por 3 × 2 e foi à semifinal. Robério (#09) fez os dois do Futfisio. Dois gols do Cuiabá no 1º tempo estão marcados na súmula com \"c\" (gol contra) dos camisas 15 e 08 do Futfisio. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "sumula": [
+    "sumulas/q2-qf3-1.jpg"
+   ]
+  },
+  "q2-qf4": {
+   "h": 4,
+   "a": 0,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#07 José Nilton Alves Andrade",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#08 Anderson Esteves da Silva",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#21 José Nilton Vitorino Lima",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#21 José Nilton Vitorino Lima",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#15 Alison Santos Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#03 Dharlly Biserra Gomes",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#03 Dharlly Biserra Gomes",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#03 Dharlly Biserra Gomes",
+     "c": "r",
+     "tp": 2
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "05/17",
+      "Ivan Rodrigues de Souza"
+     ],
+     [
+      "15",
+      "Alison Santos Silva"
+     ],
+     [
+      "08",
+      "Anderson Esteves da Silva"
+     ],
+     [
+      "10",
+      "Raí dos Santos Lima"
+     ],
+     [
+      "19",
+      "Valdeir de Melo Santos"
+     ],
+     [
+      "06",
+      "Thales de Oliveira Lima"
+     ],
+     [
+      "22",
+      "Luciano Gomes de Souza"
+     ],
+     [
+      "12/18",
+      "José Edjano Lima"
+     ],
+     [
+      "03",
+      "Mailson Valêncio Gomes"
+     ],
+     [
+      "18",
+      "Mateus dos Santos Silva"
+     ],
+     [
+      "07/23",
+      "José Nilton Alves Andrade"
+     ],
+     [
+      "25/10",
+      "Marcelo da Silva Santos"
+     ],
+     [
+      "14",
+      "José Welington da Silva"
+     ],
+     [
+      "21/11",
+      "José Nilton Vitorino Lima"
+     ],
+     [
+      "09/25",
+      "Leonardo da Silva"
+     ],
+     [
+      "02",
+      "Alan da Paz Silva"
+     ],
+     [
+      "20",
+      "Ramon Rodrigues Silva Oliveira"
+     ],
+     [
+      "01",
+      "Pedro Henrique R. dos Santos"
+     ],
+     [
+      "11",
+      "Robson Vieira da Silva"
+     ],
+     [
+      "13",
+      "Alef dos Santos Vieira"
+     ],
+     [
+      "17",
+      "Apolinário Neto Lima Silva"
+     ],
+     [
+      "23",
+      "Cauã Silva Lima"
+     ]
+    ],
+    "a": [
+     [
+      "09/14",
+      "Leogeneffer Araújo dos Santos"
+     ],
+     [
+      "21",
+      "Rodrigo Amaro de Santana"
+     ],
+     [
+      "10",
+      "Tiago dos Anjos Silva"
+     ],
+     [
+      "19",
+      "Edione Alves Vieira"
+     ],
+     [
+      "17",
+      "Genisson Rodrigues de Oliveira"
+     ],
+     [
+      "02/19",
+      "Jefersson Marques Santos"
+     ],
+     [
+      "18",
+      "Marcelo Lima Santos"
+     ],
+     [
+      "06",
+      "Nilton César dos Anjos Silva"
+     ],
+     [
+      "03",
+      "Dharlly Biserra Gomes"
+     ],
+     [
+      "07",
+      "Jonas Constante de Almeida Junior"
+     ],
+     [
+      "14",
+      "Marcos Jefferson Ramos Silva"
+     ],
+     [
+      "01",
+      "Genilton Pereira de Santana"
+     ],
+     [
+      "12",
+      "Gildevan Filgueira da Silva"
+     ],
+     [
+      "11/17",
+      "Jeosafá Pedro Andrade Ferreira"
+     ],
+     [
+      "05",
+      "José Maykon Goes da Silva"
+     ],
+     [
+      "15",
+      "Arthur Vinícius Costa Azevedo"
+     ],
+     [
+      "04/11",
+      "Athirson Carvalho de Andrade"
+     ],
+     [
+      "08/18",
+      "Ronaldo Oliveira Silva"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "16:04",
+    "mesario": "Iranildo"
+   },
+   "obs": "Quartas de final: Grêmio Capim Grosso venceu o União Canindé por 4 × 0. José Nilton Vitorino (#21) marcou duas vezes no 2º tempo. Dharlly (#03, União) levou o 2º amarelo e foi expulso. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "sumula": [
+    "sumulas/q2-qf4-1.jpg"
+   ]
+  },
+  "q1-sf2": {
+   "h": 3,
+   "a": 2,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#03 José Douglas Tavares de Melo",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#09 Celso Henrique Melo de Almeida",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#07 Wesley Assis da Silva",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#06 Erik Cauã Martins Santos",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Breno Silva dos Santos",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#16 Gilmar Gomes Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#05 Sérgio Gomes do Nascimento",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#11 Breno Silva dos Santos",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#01 Cícero Gonçalves Correia",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#11 Wanderson Assis da Silva",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#09 Paulo Henrique Cardeal Pereira",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Breno Silva dos Santos",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Breno Silva dos Santos",
+     "c": "r",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#03 Emmanuel Sarmento Oliveira",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#06 Kauan Matheus dos Santos Marques",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#05 Jamis Lima de Andrade",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "18",
+      "Robson Assis da Silva"
+     ],
+     [
+      "10",
+      "Wosley Assis da Silva"
+     ],
+     [
+      "06",
+      "Erik Cauã Martins Santos"
+     ],
+     [
+      "01",
+      "José Rafael Gomes Junior"
+     ],
+     [
+      "04",
+      "Sidney Pereira Venuto"
+     ],
+     [
+      "22",
+      "Pablo Henrique Rodrigues Nobre"
+     ],
+     [
+      "07",
+      "Wesley Assis da Silva"
+     ],
+     [
+      "08",
+      "Daniel Santana Oliveira"
+     ],
+     [
+      "11",
+      "Wanderson Assis da Silva"
+     ],
+     [
+      "03/13",
+      "José Douglas Tavares de Melo"
+     ],
+     [
+      "09",
+      "Paulo Henrique Cardeal Pereira"
+     ],
+     [
+      "02",
+      "Francisco Barbosa Rios"
+     ],
+     [
+      "05/02",
+      "Sérgio Gomes do Nascimento"
+     ],
+     [
+      "19",
+      "Gabriel Henrique Santos Fernandes"
+     ],
+     [
+      "16",
+      "Gilmar Gomes Silva"
+     ],
+     [
+      "14",
+      "Leandro Alexandrino dos Santos"
+     ],
+     [
+      "17",
+      "Maycon Junior Rodrigues da Silva"
+     ],
+     [
+      "12",
+      "Pietro Guilherme de Jesus Santos"
+     ],
+     [
+      "20",
+      "Alef Santos Andrade"
+     ],
+     [
+      "13",
+      "Hugo Feitosa Furtado"
+     ],
+     [
+      "23",
+      "Alex Sandro dos Santos Bezerra"
+     ]
+    ],
+    "a": [
+     [
+      "11",
+      "Breno Silva dos Santos"
+     ],
+     [
+      "08/19",
+      "Tiago Noia Silva"
+     ],
+     [
+      "10",
+      "Luiz Guilherme Bezerra Souza"
+     ],
+     [
+      "03",
+      "Emmanuel Sarmento Oliveira"
+     ],
+     [
+      "15/13",
+      "Dayvison Lucas Bezerra Souza"
+     ],
+     [
+      "01",
+      "Cícero Gonçalves Correia"
+     ],
+     [
+      "22",
+      "Ryckelme da Silva Santos"
+     ],
+     [
+      "13",
+      "Isaías Sobral dos Santos"
+     ],
+     [
+      "19",
+      "Valdene Marques da Silva"
+     ],
+     [
+      "04",
+      "André Luiz dos Santos Rodrigues"
+     ],
+     [
+      "12",
+      "Galdene de Souza Almeida"
+     ],
+     [
+      "09",
+      "Celso Henrique Melo de Almeida"
+     ],
+     [
+      "05",
+      "Jamis Lima de Andrade"
+     ],
+     [
+      "06/22",
+      "Kauan Matheus dos Santos Marques"
+     ],
+     [
+      "07/20",
+      "Vinícius Guilherme Alves Lima"
+     ],
+     [
+      "20",
+      "Henrique Siqueira dos Santos"
+     ],
+     [
+      "14",
+      "Manoel Henrique de Oliveira Silva"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "19:29",
+    "mesario": "Iranildo"
+   },
+   "obs": "Semifinal: Agrovila venceu o União Canindé por 3 × 2 e está na final. Breno (#11, União) levou o 2º amarelo e foi expulso. Relatório do árbitro: aos 44 min do 2º tempo, o camisa 5 do União ofendeu o árbitro após uma falta marcada e continuou com as ofensas depois do fim da partida. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "sumula": [
+    "sumulas/q1-sf2-1.jpg",
+    "sumulas/q1-sf2-2.jpg"
+   ]
+  },
+  "q2-sf1": {
+   "h": 2,
+   "a": 0,
+   "goals": [
+    {
+     "t": "h",
+     "p": "#15 Cleilson Rodrigues dos Santos",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#15 Cleilson Rodrigues dos Santos",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#07 João Paulo Leite da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#08 Hugo Feitosa Furtado",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#06 Luciano Oliveira Santos",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#14 Alef Santos Andrade",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "h",
+     "p": "#18 Carlos André Ferreira Feitosa",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "08",
+      "Hugo Feitosa Furtado"
+     ],
+     [
+      "06",
+      "Jaildo Gomes de Resende"
+     ],
+     [
+      "09",
+      "Elvis Américo Jesus dos Santos"
+     ],
+     [
+      "18",
+      "Carlos André Ferreira Feitosa"
+     ],
+     [
+      "05",
+      "Rafael da Silva Moura"
+     ],
+     [
+      "20",
+      "Welgton Rodrigues do Nascimento"
+     ],
+     [
+      "04",
+      "Alex Sandro dos Santos Bezerra"
+     ],
+     [
+      "02",
+      "Carlos Adriano dos Santos"
+     ],
+     [
+      "23/16",
+      "Davi Souza Silva"
+     ],
+     [
+      "19",
+      "Alex Barbosa da Cruz"
+     ],
+     [
+      "07/20",
+      "João Paulo Leite da Silva"
+     ],
+     [
+      "10/17",
+      "Geovane da Conceição Morais"
+     ],
+     [
+      "14/02",
+      "Alef Santos Andrade"
+     ],
+     [
+      "16",
+      "Júlio Ramon Ribeiro Viana"
+     ],
+     [
+      "17",
+      "Fábio Ferreira Feitosa"
+     ],
+     [
+      "13/06",
+      "Jadilson Martins dos Santos"
+     ],
+     [
+      "12",
+      "Paulo Ricardo Siqueira Sandes"
+     ],
+     [
+      "15/09",
+      "Cleilson Rodrigues dos Santos"
+     ]
+    ],
+    "a": [
+     [
+      "71",
+      "Mateus Marques dos Santos"
+     ],
+     [
+      "19",
+      "Marcelo Agusto Alves dos Santos"
+     ],
+     [
+      "14",
+      "Maciel dos Santos"
+     ],
+     [
+      "08/11",
+      "Emerson Alves dos Santos"
+     ],
+     [
+      "11",
+      "Adrieu Evangelista dos Santos"
+     ],
+     [
+      "13/07",
+      "Rodrigo de Souza Silva"
+     ],
+     [
+      "05",
+      "Lucas Jacinto de Meneses"
+     ],
+     [
+      "02",
+      "Eronias Viana dos Santos"
+     ],
+     [
+      "09",
+      "Edenilson Ramos dos Santos"
+     ],
+     [
+      "18",
+      "Matheus Ramos dos Santos"
+     ],
+     [
+      "17",
+      "Helbert Cavalcante da Cruz"
+     ],
+     [
+      "16",
+      "Gabriel Miguel da Silva"
+     ],
+     [
+      "04",
+      "Pedro Lucas Souza da Silva"
+     ],
+     [
+      "03",
+      "Lázaro Evangelista dos Santos"
+     ],
+     [
+      "15",
+      "Mardinio Bernardino Gomes"
+     ],
+     [
+      "10",
+      "José Gabriel Bezerra da Silva"
+     ],
+     [
+      "21",
+      "João Pedro Rodrigues da Silva"
+     ],
+     [
+      "07",
+      "Lucas Gabryell Araújo dos Santos"
+     ],
+     [
+      "06",
+      "Luciano Oliveira Santos"
+     ],
+     [
+      "22",
+      "Adiel dos Santos Lisboa"
+     ],
+     [
+      "20/21",
+      "Kayky Martins de Sá"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "15:56",
+    "mesario": "Iranildo"
+   },
+   "obs": "Semifinal: Agrovila venceu o Lagoa do Frio por 2 × 0, com os dois gols de Cleilson (#15), e está na final. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "sumula": [
+    "sumulas/q2-sf1-1.jpg"
+   ]
+  },
+  "q2-sf2": {
+   "h": 0,
+   "a": 2,
+   "goals": [
+    {
+     "t": "a",
+     "p": "#10 Alexsandro dos Santos Lima",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#09 Wanderson Félix Lima",
+     "tp": 2
+    }
+   ],
+   "cards": [
+    {
+     "t": "h",
+     "p": "#02 Alan da Paz Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#04 Alison Santos Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#02 Marx Alves da Silva",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#08 Diego Santos da Conceição",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "a",
+     "p": "#10 Alexsandro dos Santos Lima",
+     "c": "y",
+     "tp": 1
+    },
+    {
+     "t": "h",
+     "p": "#05 Ivan Rodrigues de Souza",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#11 Gleison Santos de Sá",
+     "c": "y",
+     "tp": 2
+    },
+    {
+     "t": "a",
+     "p": "#18 Leandro Gonçalves da Silva",
+     "c": "y",
+     "tp": 2
+    }
+   ],
+   "atletas": {
+    "h": [
+     [
+      "05",
+      "Ivan Rodrigues de Souza"
+     ],
+     [
+      "04",
+      "Alison Santos Silva"
+     ],
+     [
+      "08",
+      "Anderson Esteves da Silva"
+     ],
+     [
+      "10",
+      "Raí dos Santos Lima"
+     ],
+     [
+      "06",
+      "Thales de Oliveira Lima"
+     ],
+     [
+      "22",
+      "Luciano Gomes de Souza"
+     ],
+     [
+      "12/09",
+      "José Edjano Lima"
+     ],
+     [
+      "03/21",
+      "Mailson Valêncio Gomes"
+     ],
+     [
+      "21",
+      "Mateus dos Santos Silva"
+     ],
+     [
+      "07/10",
+      "José Nilton Alves Andrade"
+     ],
+     [
+      "23",
+      "Marcelo da Silva Santos"
+     ],
+     [
+      "16",
+      "José Welington da Silva"
+     ],
+     [
+      "17/11",
+      "José Nilton Vitorino Lima"
+     ],
+     [
+      "09",
+      "Leonardo da Silva"
+     ],
+     [
+      "02",
+      "Alan da Paz Silva"
+     ],
+     [
+      "20/23",
+      "Ramon Rodrigues Silva Oliveira"
+     ],
+     [
+      "01",
+      "Pedro Henrique R. dos Santos"
+     ],
+     [
+      "11",
+      "Robson Vieira da Silva"
+     ],
+     [
+      "15",
+      "Apolinário Neto Lima Silva"
+     ],
+     [
+      "18/06",
+      "Camilo dos Santos Silva"
+     ]
+    ],
+    "a": [
+     [
+      "08",
+      "Diego Santos da Conceição"
+     ],
+     [
+      "02/18",
+      "Marx Alves da Silva"
+     ],
+     [
+      "09/17",
+      "Wanderson Félix Lima"
+     ],
+     [
+      "06",
+      "Rangel Silva Santos"
+     ],
+     [
+      "07/14",
+      "Jaelson dos Santos Torres"
+     ],
+     [
+      "14",
+      "Izaelson Nunes"
+     ],
+     [
+      "20",
+      "Paulo Henrique Félix dos Santos"
+     ],
+     [
+      "15",
+      "Ronald Santos da Cruz"
+     ],
+     [
+      "01",
+      "José Cleildo Vieira de Góis"
+     ],
+     [
+      "13",
+      "Luciano Souza de Oliveira"
+     ],
+     [
+      "03",
+      "Cristiano Silva do Carmo"
+     ],
+     [
+      "16",
+      "Bruno Sousa Andrade"
+     ],
+     [
+      "05/15",
+      "Adisson Andrade de Jesus"
+     ],
+     [
+      "18",
+      "Leandro Gonçalves da Silva"
+     ],
+     [
+      "17",
+      "Allisson Torres dos Santos"
+     ],
+     [
+      "29",
+      "Samuel Nazaré dos Santos"
+     ],
+     [
+      "04/20",
+      "Jaelson Félix da Silva"
+     ],
+     [
+      "10",
+      "Alexsandro dos Santos Lima"
+     ],
+     [
+      "11",
+      "Gleison Santos de Sá"
+     ]
+    ]
+   },
+   "info": {
+    "inicio": "15:53",
+    "mesario": "Iranildo"
+   },
+   "obs": "Semifinal: Cuiabá venceu o Grêmio Capim Grosso por 2 × 0 (gols de Alexsandro #10 e Wanderson Félix #09 no 2º tempo) e está na final. Gols e cartões lançados pelo número da camisa anotado na súmula.",
+   "at": "2026-12-14T14:47:07-03:00",
+   "sumula": [
+    "sumulas/q2-sf2-1.jpg"
+   ]
   }
  }
 }
