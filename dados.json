@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-23T15:09:51-03:00",
+ "updatedAt": "2026-12-23T15:12:26-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -11258,6 +11258,23 @@
    "cards": [],
    "obs": "Final do 1º Quadro: Agrovila venceu o Capim Grosso por 1 × 0 e é campeão municipal 2026. Resultado informado pela organização; autor do gol e cartões serão lançados quando a súmula for recebida.",
    "at": "2026-12-23T15:09:51-03:00"
+  },
+  "q2-f": {
+   "h": 1,
+   "a": 1,
+   "adv": "h",
+   "goals": [],
+   "cards": [],
+   "obs": "Final do 2º Quadro: 1 × 1 no tempo normal; Agrovila venceu o Cuiabá nos pênaltis e é campeão municipal 2026 do 2º Quadro. Resultado informado pela organização; placar dos pênaltis, autores dos gols e cartões serão lançados quando a súmula for recebida.",
+   "at": "2026-12-23T15:12:26-03:00"
+  },
+  "vet-18": {
+   "h": 0,
+   "a": 0,
+   "goals": [],
+   "cards": [],
+   "obs": "Empate em 0 × 0 (1 ponto para cada). Informado que o Curituba venceu nos pênaltis; na 1ª fase os pênaltis não alteram a pontuação. Detalhes serão lançados quando a súmula for recebida.",
+   "at": "2026-12-23T15:12:26-03:00"
   }
  }
 }
