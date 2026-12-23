@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-14T17:09:25-03:00",
+ "updatedAt": "2026-12-23T15:09:51-03:00",
  "config": {
   "pix": {
    "chave": "4c1b82cc-c5ea-4e9a-ab03-493e97aa34ef",
@@ -11250,6 +11250,14 @@
    ],
    "obs": "Semifinal: Curituba venceu a ADEC por 4 × 1 e está na final. Fábio Junho (#19) e Israel (#11) marcaram dois gols cada. Quatro expulsões no 2º tempo: Deliano (#21) e João Paulo Nunes (#23), do Curituba; Josenilson (#13) e Luiz Afrânio (#25), da ADEC. Gols e cartões lançados pelo número da camisa anotado na súmula.",
    "at": "2026-12-14T17:09:25-03:00"
+  },
+  "q1-f": {
+   "h": 0,
+   "a": 1,
+   "goals": [],
+   "cards": [],
+   "obs": "Final do 1º Quadro: Agrovila venceu o Capim Grosso por 1 × 0 e é campeão municipal 2026. Resultado informado pela organização; autor do gol e cartões serão lançados quando a súmula for recebida.",
+   "at": "2026-12-23T15:09:51-03:00"
   }
  }
 }
