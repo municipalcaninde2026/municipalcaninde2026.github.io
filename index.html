@@ -898,7 +898,7 @@ function bracket(comp){
   const C=CATS[UI.cat];const ko=C.list.filter(m=>m.ko);
   const col=(f,t)=>`<div class="col"><h4>${t}</h4>${ko.filter(m=>m.fase===f).map(m=>kmatch(m,comp)).join('')}</div>`;
   const champ=comp.champ?`<div class="champ">${TROPHY}<div><span class="eyebrow">Campeão${UI.sim?' (simulação)':''}</span><b>${esc(clubName(comp.champ))}</b><span class="muted">Vice: ${esc(clubName(comp.vice))} · Prêmio ${esc(C.premio[0])}</span></div></div>`:'';
-  return `${C.fmt==='q'?AVISO_QF:''}${champ}${!comp.done?`<div class="projbox"><b>Projeção · se a 1ª fase terminasse hoje</b><span>Montada com ${comp.played} de ${comp.total} jogos da 1ª fase, pela classificação atual e pelos critérios do Art. 20. Muda a cada rodada; os confrontos oficiais só ficam definidos quando a 1ª fase terminar.</span></div>`:''}
+  return `${C.fmt==='q'?AVISO_QF:''}${champ}${!comp.done&&!comp.champ?`<div class="projbox"><b>Projeção · se a 1ª fase terminasse hoje</b><span>Montada com ${comp.played} de ${comp.total} jogos da 1ª fase, pela classificação atual e pelos critérios do Art. 20. Muda a cada rodada; os confrontos oficiais só ficam definidos quando a 1ª fase terminar.</span></div>`:''}
    <div class="bracket"><div class="br ${C.fmt==='v'?'v':''}">${C.fmt==='q'?col('Quartas','Quartas de final'):''}${col('Semifinal','Semifinais')}${col('Final','Final · 20/12')}</div></div>
    ${C.fmt==='q'?semiTable(comp):''}`;
 }
